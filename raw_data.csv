@@ -1,0 +1,721 @@
+﻿Order_ID,Order_Date,Region,State,Product_Category,Product_Name,Salesperson,Customer_Segment,Sales_Channel,Quantity,Unit_Price,Discount_Percent,Sales_Amount,Cost_Amount,Profit_Amount,Payment_Method
+ORD100001,18/12/2023,North,Delhi,Groceries,Basmati Rice 10kg,Amit Sharma,Retail,Online,19,759,7,13411.53,8281.59,5129.94,Net Banking
+ORD100002,13/01/2025,Central,Chhattisgarh,Home & Kitchen,Cookware Set,Anjali Jain,Retail,Distributor,5,3975,26,14707.5,9448.24,5259.26,Credit Card
+ORD100003,09/10/2024,East,West Bengal,Home & Kitchen,Mixer Grinder,Rohit Kumar,Retail,Online,23,4961,3,110679.91,74331.76,36348.15,Net Banking
+ORD100004,25/03/2025,North,Delhi,Groceries,Tea Pack,Aarti Mishra,Corporate,In-Store,3,478,22,1118.52,787.67,330.85,Cash
+ORD100005,19/11/2024,Central,Madhya Pradesh,Apparel,Women's Kurti,Ankit Kumar,Retail,In-Store,30,1916,19,46558.8,33659.32,12899.48,UPI
+ORD100006,01/01/2022,Central,Uttar Pradesh,Furniture,Wardrobe,Neha Gupta,Corporate,In-Store,19,35375,18,551142.5,347140.99,204001.51,Credit Card
+ORD100007,20/08/2025,North,Haryana,Electronics,Laptop,Ankit Kumar,Retail,Distributor,8,34675,5,263530.0,194979.69,68550.31,Net Banking
+ORD100008,03/11/2025,East,West Bengal,Electronics,Laptop,Pankaj Gupta,Retail,Online,18,35845,22,503263.8,341492.21,161771.59,Net Banking
+ORD100009,09/04/2024,North,Punjab,Furniture,Dining Table,Kavita Tiwari,Corporate,In-Store,35,41958,2,1439159.4,924833.76,514325.64,Net Banking
+ORD100010,15/08/2024,North,Haryana,Home & Kitchen,Mixer Grinder,Deepak Sharma,Small Business,In-Store,9,2884,2,25436.88,18794.37,6642.51,Cash
+ORD100011,19/08/2022,South,Tamil Nadu,Furniture,Wardrobe,Sneha Jain,Corporate,Online,24,27933,1,663688.08,468033.68,195654.4,Net Banking
+ORD100012,23/10/2025,South,Tamil Nadu,Home & Kitchen,Mixer Grinder,Nitin Saxena,Corporate,Online,15,4796,16,60429.6,37280.76,23148.84,Credit Card
+ORD100013,13/07/2022,West,Gujarat,Furniture,Wardrobe,Pooja Mishra,Retail,Distributor,48,"₹57,005.00",16,2298441.6,1533860.53,764581.07,UPI
+ORD100014,01/03/2025,East,Odisha,Electronics,Smart LED TV 43-inch,Amit Sharma,Retail,Online,39,22238,5,823917.9,517579.65,306338.25,Credit Card
+ORD100015,17/12/2023,North,Punjab,Home & Kitchen,Cookware Set,Anjali Jain,Small Business,Distributor,9,3501,29,22371.39,16149.78,6221.61,Credit Card
+ORD100016,19/10/2023,East,Bihar,Furniture,Dining Table,Rohit Kumar,Retail,Online,2,12240,25,18360.0,11582.2,6777.8,Credit Card
+ORD100017,04/12/2022,South,Tamil Nadu,Home & Kitchen,Cookware Set,Vikas Patel,Corporate,In-Store,24,3233,18,63625.44,40796.55,22828.89,Cash
+ORD100018,06/04/2025,South,Tamil Nadu,Apparel,Women's Kurti,Kavita Tiwari,Small Business,Distributor,29,2497,15,61551.05,39542.54,22008.51,Cash
+ORD100019,13/05/2024,West,Gujarat,Electronics,Bluetooth Speaker,Ritu Patel,Small Business,Online,38,2383,8,83309.68,60443.2,22866.48,Net Banking
+ORD100020,08/04/2022,West,Gujarat,Home & Kitchen,Mixer Grinder,Sneha Jain,Corporate,Online,18,5380,3,93934.8,56424.93,37509.87,UPI
+ORD100021,07/04/2025,East,Bihar,Home & Kitchen,Cookware Set,Kavita Tiwari,Retail,Distributor,32,1244,18,32642.56,22481.36,10161.2,UPI
+ORD100022,11/04/2025,North,Haryana,Apparel,Men's T-Shirt,Priya Singh,Corporate,In-Store,43,788,1,33545.16,24875.11,8670.05,Credit Card
+ORD100023,09/11/2022,North,Delhi,Furniture,Office Chair,Rahul Verma,Retail,Distributor,23,3764,30,60600.4,43612.64,16987.76,Net Banking
+ORD100024,16/08/2025,North,Punjab,Home & Kitchen,Cookware Set,Rahul Verma,Retail,In-Store,15,6966,17,71063.42,58374.92,28351.78,Credit Card
+ORD100025,18/08/2025,North,Delhi,Furniture,Office Chair,Shreya Singh,Retail,In-Store,41,11969,17,407305.07,270903.31,136401.76,Cash
+ORD100026,19/11/2025,Central,Uttar Pradesh,Apparel,Men's T-Shirt,Sunita Sharma,Retail,Online,35,688,3,23357.6,16281.33,7076.27,Credit Card
+ORD100027,09/05/2023,East,West Bengal,Furniture,Dining Table,Amit Sharma,Corporate,Online,6,43505,12,229706.4,161807.42,67898.98,Cash
+ORD100028,23/02/2022,West,Gujarat,Apparel,Men's T-Shirt,Manoj Verma,Corporate,In-Store,26,552,6,13490.88,8484.08,5006.8,Net Banking
+ORD100029,11/12/2023,North,Haryana, HOME & KITCHEN ,Cookware Set,Swati Chauhan,Retail,Online,41,5734,17,195128.02,124696.38,70431.64,Cash
+ORD100030,23/04/2025,Central,Uttar Pradesh,Electronics,Bluetooth Speaker,Manoj Verma,Small Business,Distributor,20,2781,23,42827.4,30617.11,12210.29,UPI
+ORD100031,20/02/2024,North,Delhi,Groceries,Cooking Oil 5L,Pooja Mishra,Corporate,Online,16,1140,30,12768.0,9342.9,3425.1,Net Banking
+ORD100032,18/01/2022,North,Haryana,Groceries,Tea Pack,Pooja Mishra,Small Business,Distributor,50,412,7,19158.0,13235.86,5922.14,UPI
+ORD100033,10/04/2024,Central,Chhattisgarh,Apparel,Women's Kurti,Vivek Kumar,Retail,In-Store,20,2750,19,44550.0,29403.33,15146.67,Net Banking
+ORD100034,02/07/2022,North,Punjab,Home & Kitchen,Air Fryer,Aarti Mishra,Corporate,In-Store,2,9565,17,15877.9,11038.75,4839.15,UPI
+ORD100035,06/01/2022,East,Odisha,Groceries,Basmati Rice 10kg,Aarti Mishra,Small Business,In-Store,17,839,0,14263.0,9228.37,5034.63,Credit Card
+ORD100036,21/12/2022,West,Rajasthan,Home & Kitchen,Mixer Grinder,Swati Chauhan,Corporate,In-Store,20,2046,1,40510.8,29266.06,11244.74,Net Banking
+ORD100037,03/01/2024,East,West Bengal,Groceries,Basmati Rice 10kg,Vivek Kumar,Small Business,Online,8,1658,12,11672.32,7788.02,3884.3,UPI
+ORD100038,26/09/2023,East,Odisha,Electronics,Smart LED TV 43-inch,Vivek Kumar,Corporate,Online,21,41813,16,737581.32,495813.27,241768.05,UPI
+ORD100039,14/10/2024,East,West Bengal,Furniture,Dining Table,Nisha Yadav,Corporate,Distributor,7,32342,28,163003.68,118144.15,44859.53,Credit Card
+ORD100040,10/12/2024,North,Punjab,Electronics,Smart LED TV 43-inch,Rahul Verma,Retail,Online,40,20562,1,814255.2,573388.54,240866.66,UPI
+ORD100041,01/05/2023,West,Gujarat,Electronics,Smart LED TV 43-inch,Sneha Jain,Retail,In-Store,33,38422,0,1267926.0,949792.94,318133.06,Credit Card
+ORD100042,04/03/2022,West,Gujarat,Groceries,Tea Pack,Swati Chauhan,Retail,Distributor,47,594,23,21496.86,13563.27,7933.59,Credit Card
+ORD100043,02/04/2024,West,Maharashtra,Home & Kitchen,Air Fryer,Arjun Singh,Small Business,Distributor,24,9803,11,209392.08,147073.83,62318.25,Net Banking
+ORD100044,15/02/2022,South,Tamil Nadu,Furniture,Office Chair,Ankit Kumar,Retail,Online,21,4864,10,91929.6,67637.02,24292.58,Credit Card
+ORD100045,23-Sep-2024,North,Punjab,Groceries,Cooking Oil 5L,Rahul Verma,Corporate,Online,38,1016,25,28956.0,19259.93,9696.07,Credit Card
+ORD100046,07-2025,South,Karnataka,Furniture,Wardrobe,Nisha Yadav,Small Business,Online,6,22380,6,126223.2,82788.87,43434.33,Net Banking
+ORD100047,14/04/2022,North,Punjab,Home & Kitchen,Air Fryer,Pankaj Gupta,Corporate,Distributor,18,6831,4,118039.68,73440.47,44599.21,Credit Card
+ORD100048,24/11/2022,East,Odisha,Electronics,Smart LED TV 43-inch,Megha Gupta,Retail,In-Store,9,49016,3,427909.68,290390.85,137518.83,Credit Card
+ORD100049,28/02/2025,South,Telangana,Electronics,Smart LED TV 43-inch,Manoj Verma,Small Business,In-Store,4,48932,9,178112.48,117510.72,60601.76,UPI
+ORD100050,06/03/2023,East,Bihar,Electronics,Bluetooth Speaker,Ritu Patel,Retail,Distributor,48,2324,13,97050.24,61425.23,35625.01,Net Banking
+ORD100051,27/11/2022,South,Karnataka,Furniture,Office Chair,Ankit Kumar,Corporate,In-Store,20,8615,0,172300.0,128448.53,43851.47,Cash
+ORD100052,20/12/2023,Central,Chhattisgarh,Home & Kitchen,Air Fryer,Megha Gupta,Retail,In-Store,37,11450,13,368575.5,223067.38,145508.12,Cash
+ORD100053,24/11/2024,West,Gujarat,Groceries,Cooking Oil 5L,Pankaj Gupta,Retail,In-Store,16,1342,21,16962.88,11234.63,5728.25,Credit Card
+ORD100054,26/08/2025,South,Karnataka, APPAREL ,Jeans,Priya Singh,Corporate,Online,33,4498,24,112809.84,78463.85,34345.99,Net Banking
+ORD100055,25/09/2024,West,Maharashtra,Home & Kitchen,Air Fryer,Shreya Singh,Retail,Distributor,14,4313,20,48305.6,29427.86,18877.74,Net Banking
+ORD100056,06/09/2025,East,West Bengal,Groceries,Cooking Oil 5L,Anjali Jain,Small Business,In-Store,6,623,22,2915.64,2163.21,752.43,Cash
+ORD100057,18/11/2024,West,Rajasthan,Home & Kitchen,Mixer Grinder,Sunita Sharma,Corporate,In-Store,47,3661,3,166904.99,109184.11,57720.88,Net Banking
+ORD100058,04/08/2025,West,Gujarat,Furniture,Office Chair,Pankaj Gupta,Retail,Distributor,30,10793,5,307600.5,218105.13,89495.37,Net Banking
+ORD100059,16/11/2024,North,Delhi,Groceries,Cooking Oil 5L,Ankit Kumar,Small Business,Distributor,3,1057,20,2536.8,1746.83,789.97,UPI
+ORD100060,20/09/2023,East,West Bengal,Apparel,Women's Kurti,Arjun Singh,Corporate,Online,22,1367,21,23758.46,16955.87,6802.59,Net Banking
+ORD100061,14/04/2023,West,Rajasthan,Electronics,Wireless Earbuds,Aarti Mishra,Small Business,Distributor,30,1101,22,25763.4,16751.64,9011.76,Credit Card
+ORD100062,09/12/2022,South,Karnataka,Electronics,Bluetooth Speaker,Anjali Jain,Corporate,Online,43,2705,17,96541.45,64088.8,32452.65,Credit Card
+ORD100063,16/03/2022,Central,Madhya Pradesh,Furniture,Dining Table,Swati Chauhan,Small Business,Distributor,36,33866,25,914382.0,565991.5,348390.5,UPI
+ORD100064,12/03/2022,North,Punjab,Home & Kitchen,Mixer Grinder,Sneha Jain,Small Business,In-Store,48,4234,2,199167.36,140995.68,58171.68,Credit Card
+ORD100065,12-2025,East,West Bengal,Furniture,Dining Table,Ritu Patel,Small Business,Online,9,37983,19,276896.07,166860.95,110035.12,Net Banking
+ORD100066,26-Oct-2023,West,Rajasthan,Electronics,Smart LED TV 43-inch,Ritu Patel,Retail,In-Store,39,27523,29,762111.87,545074.18,217037.69,Cash
+ORD100067,08/06/2023,East,West Bengal,Groceries,Basmati Rice 10kg,Manoj Verma,Corporate,In-Store,30,1521,27,33309.9,23231.46,10078.44,UPI
+ORD100068,17/10/2024,West,Gujarat,Apparel,Women's Kurti,Amit Sharma,Small Business,Online,32,915,10,26352.0,18376.56,7975.44,UPI
+ORD100069,06/01/2025,East,West Bengal,Furniture,Wardrobe,Sunita Sharma,Corporate,Online,27,50913,4,1319664.96,793811.34,525853.62,Credit Card
+ORD100070,28/12/2025,Central,Chhattisgarh,Home & Kitchen,Air Fryer,Nitin Saxena,Small Business,Online,5,4497,25,16863.75,10545.82,6317.93,Credit Card
+ORD100071,03/04/2023,South,Karnataka,Apparel,Men's T-Shirt,Vikas Patel,Small Business,In-Store,38,565,24,16317.2,10949.53,5367.67,Cash
+ORD100072,23/09/2025,East,West Bengal,Electronics,Bluetooth Speaker,Sunita Sharma,Corporate,Distributor,30,3450,17,85905.0,52189.29,33715.71,UPI
+ORD100073,09/04/2025,North,Punjab,Electronics,Smart LED TV 43-inch,Arjun Singh,Small Business,In-Store,38,37367,15,1206954.1,901505.57,305448.53,Net Banking
+ORD100074,03/09/2022,North,Haryana,Apparel,Women's Kurti,Ankit Kumar,Retail,In-Store,4,824,11,2933.44,1849.48,1083.96,Cash
+ORD100075,17/11/2024,North,Delhi,Home & Kitchen,Air Fryer,Rahul Verma,Corporate,Online,11,13023,1,141820.47,91845.83,49974.64,Net Banking
+ORD100076,24/07/2023,South,Tamil Nadu,Apparel,Jeans, Ankit Kumar ,Retail,In-Store,7,1697,0,11879.0,7791.39,4087.61,Cash
+ORD100077,23/01/2022,Central,Chhattisgarh,Groceries,Basmati Rice 10kg,Ankit Kumar,Small Business,In-Store,5,1296,5,6156.0,3719.38,2436.62,Net Banking
+ORD100078,18/03/2024,West,Maharashtra,Electronics,Wireless Earbuds,Swati Chauhan,Retail,Online,27,3741,17,83835.81,57974.73,25861.08,UPI
+ORD100079,17/10/2023,South,Karnataka,Groceries,Cooking Oil 5L,Manoj Verma,Small Business,In-Store,13,1141,20,11866.4,8880.19,2986.21,Credit Card
+ORD100080,18/10/2025,East,Bihar,Electronics,Wireless Earbuds,Shreya Singh,Small Business,Online,18,3168,28,41057.28,30298.78,10758.5,Credit Card
+ORD100081,21/02/2022,West,Gujarat,Home & Kitchen,Air Fryer,Kavita Tiwari,Retail,Distributor,24,10112,24,184442.88,117125.15,67317.73,Cash
+ORD100082,04/10/2024,Central,Madhya Pradesh,Apparel,Women's Kurti,Rahul Verma,Retail,In-Store,10,2666,30,18662.0,13200.16,5461.84,Net Banking
+ORD100083,10/10/2023,East,Bihar,Home & Kitchen,Mixer Grinder,Amit Sharma,Retail,Online,4,4333,26,12825.68,7933.19,4892.49,UPI
+ORD100084,08/01/2023,South,Tamil Nadu,Furniture,Office Chair,Kavita Tiwari,Retail,Online,21,6164,26,95788.56,61386.61,34401.95,Credit Card
+ORD100085,27/03/2025,North,Haryana,Home & Kitchen,Mixer Grinder,Amit Sharma,Small Business,In-Store,22,5931,28,93947.04,69301.6,24645.44,UPI
+ORD100086,10/09/2023,East,Bihar,Apparel,Jeans,Arjun Singh,Small Business,In-Store,10,4063,11,36160.7,25340.67,10820.03,Credit Card
+ORD100087,16/03/2025,North,Haryana,Home & Kitchen,Air Fryer,Sunita Sharma,Small Business,Distributor,14,7296,10,91929.6,65065.03,26864.57,Cash
+ORD100088,17/05/2023,Central,Chhattisgarh,Apparel,Men's T-Shirt,Arjun Singh,Small Business,In-Store,7,1071,19,6072.57,4133.62,1938.95,Credit Card
+ORD100089,07/01/2023,North,Haryana,Furniture,Wardrobe,Ankit Kumar,Corporate,Online,18,46813,24,640401.84,447251.92,193149.92,Credit Card
+ORD100090,03/08/2024,South,Telangana,Electronics,Bluetooth Speaker,Neha Gupta,Retail,Distributor,19,4303,15,69493.45,46229.33,23264.12,Net Banking
+ORD100091,12/10/2024,Central,Chhattisgarh,Apparel,Jeans,Pooja Mishra,Retail,Distributor,5,3145,13,13680.75,9166.16,4514.59,UPI
+ORD100092,12/03/2025,Central,Uttar Pradesh,Home & Kitchen,Mixer Grinder,Priya Singh,Corporate,Online,25,2640,,52800.0,38237.24,14562.76,Credit Card
+ORD100093,09/10/2022,East,Odisha,Furniture,Dining Table,Manoj Verma,Corporate,In-Store,1,34358,27,25081.34,16708.47,8372.87,UPI
+ORD100094,02/10/2025,West,Rajasthan,Home & Kitchen,Mixer Grinder,Aarti Mishra,Corporate,Online,13,4494,28,42063.84,29915.42,12148.42,Credit Card
+ORD100095,18/05/2023,East,Bihar,Furniture,Office Chair,Sunita Sharma,Retail,In-Store,7,3503,15,20842.85,15072.51,5770.34,Cash
+ORD100096,01/11/2022,East,Bihar,Home & Kitchen,Mixer Grinder,Sandeep Yadav,Small Business,In-Store,28,4422,13,107719.92,76728.93,30990.99,Cash
+ORD100097,06/12/2022,West,Maharashtra,Groceries,Basmati Rice 10kg,Pooja Mishra,Small Business,In-Store,41,1588,18,53388.56,33398.22,19990.34,UPI
+ORD100098,22/11/2025,West,Gujarat,Furniture,Dining Table,Rahul Verma,Corporate,In-Store,29,24614,19,578182.86,406180.6,172002.26,Cash
+ORD100099,18/05/2025,East,Bihar,Electronics,Bluetooth Speaker,Nitin Saxena,Retail,Distributor,5,2320,21,9164.0,6592.01,2571.99,Net Banking
+ORD100100,17/11/2024,South,Telangana,Groceries,Cooking Oil 5L,Neha Gupta,Small Business,Distributor,49,1057,9,47131.63,28368.51,18763.12,UPI
+ORD100101,17/06/2022,West,Gujarat,Home & Kitchen,Cookware Set,Kavita Tiwari,Small Business,In-Store,39,4482,24,132846.48,85590.68,47255.8,Net Banking
+ORD100102,11/06/2025,North,Haryana,Electronics,Bluetooth Speaker,Aarti Mishra,Small Business,Distributor,46,3517,6,152075.08,104059.52,48015.56,Credit Card
+ORD100103,18/08/2024,West,Rajasthan,Apparel,Women's Kurti,Manoj Verma,Small Business,Distributor,6,1786,18,8787.12,5741.99,3045.13,Cash
+ORD100104,14/08/2025,West,Gujarat,Home & Kitchen,Air Fryer,Shreya Singh,Retail,In-Store,31,5017,21,122866.33,91746.58,31119.75,Net Banking
+ORD100209,24/12/2025,East,Bihar,Electronics,Bluetooth Speaker,Pooja Mishra,Small Business,In-Store,42,962,24,30707.04,19634.27,11072.77,UPI
+ORD100106,07/10/2024,East,Odisha,Apparel,Women's Kurti,Sunita Sharma,Corporate,Online,35,1699,29,42220.15,26530.78,15689.37,UPI
+ORD100107,13/11/2022,Central,Uttar Pradesh,Furniture,Dining Table,Rahul Verma,Retail,Distributor,31,30381,13,819375.57,608751.91,210623.66,UPI
+ORD100108,18/01/2023,East,Odisha,Apparel,Men's T-Shirt,Neha Gupta,Corporate,In-Store,35,521,3,17687.95,12970.69,4717.26,UPI
+ORD100109,16/02/2022,North,Haryana,Furniture,Office Chair,Neha Gupta,Retail,Distributor,8,2848,7,21189.12,15641.08,5548.04,Net Banking
+ORD100110,12-2023,Central,Uttar Pradesh,Groceries,Tea Pack,Rohit Kumar,Retail,In-Store,42,314,27,9627.24,6025.17,3602.07,Net Banking
+ORD100111,20/09/2022,Central,Chhattisgarh,Groceries,Tea Pack,Deepak Sharma,Small Business,Online,38,563,29,15189.74,9574.79,5614.95,Cash
+ORD100112,23/04/2023,West,Gujarat,Furniture,Dining Table,Manoj Verma,Corporate,In-Store,27,26098,5,669413.7,456666.14,212747.56,UPI
+ORD100113,16/04/2023,East,Bihar,Electronics,Bluetooth Speaker,Nisha Yadav,Retail,Online,27,967,26,19320.66,12321.62,6999.04,Net Banking
+ORD100114,21/12/2022,West,Rajasthan,Furniture,Wardrobe,Pooja Mishra,Retail,Online,44,58963,28,1867947.84,1309721.88,558225.96,Cash
+ORD100115,22/08/2023,West,Gujarat,Home & Kitchen,Air Fryer,Sneha Jain,Retail,Online,50,13933,26,525808.11,309465.69,206055.31,Cash
+ORD100116,26/05/2022,North,Punjab,Electronics,Laptop,Rohit Kumar,Retail,Online,4,37696,21,119119.36,85977.55,33141.81,UPI
+ORD100117,23/12/2023,West,Rajasthan,Electronics,Bluetooth Speaker,Ankit Kumar,Retail,Online,23,3309,19,61646.67,40033.54,21613.13,Cash
+ORD100118,17/11/2025,North,Punjab,Groceries,Basmati Rice 10kg,Megha Gupta,Small Business,Online,19,790,17,12458.3,8530.1,3928.2,UPI
+ORD100119,11/05/2022,East,Bihar,Groceries,Tea Pack,Shreya Singh,Small Business,Distributor,23,537,9,11239.41,8194.91,3044.5,Credit Card
+ORD100120,09-2024,North,Delhi,Groceries,Tea Pack,Arjun Singh,Small Business,In-Store,32,130,24,3161.6,2060.37,1101.23,Net Banking
+ORD100121,08/06/2022,West,Maharashtra,Furniture,Office Chair,Amit Sharma,Small Business,Online,44,4727,27,151831.24,101611.72,50219.52,Credit Card
+ORD100122,21/08/2025,East,Odisha,Groceries,Basmati Rice 10kg,Pankaj Gupta,Retail,In-Store,17,1153,22,15288.78,11224.72,4064.06,Cash
+ORD100123,10/04/2025,West,Maharashtra,Groceries,Basmati Rice 10kg,Nisha Yadav,Corporate,In-Store,11,1143,1,12447.27,8880.72,3566.55,Credit Card
+ORD100124,26/07/2023,West,Gujarat,Apparel,Men's T-Shirt,Shreya Singh,Retail,In-Store,8,1084,14,7457.92,5276.61,2181.31,Credit Card
+ORD100125,23/02/2025,East,West Bengal,Home & Kitchen,Cookware Set,Neha Gupta,Retail,In-Store,16,5736,11,81680.64,54976.76,26703.88,Cash
+ORD100126,04/04/2024,South,Telangana,Electronics,Smart LED TV 43-inch,Rahul Verma,Retail,Distributor,36,42091,5,1439512.2,916355.19,523157.01,UPI
+ORD100127,04/12/2022,East,Bihar,Groceries,Tea Pack,Shreya Singh,Retail,Online,43,548,13,20500.68,14814.04,5686.64,Credit Card
+ORD100128,07/12/2024,South,Karnataka,Home & Kitchen,Mixer Grinder,Vivek Kumar,Small Business,Online,16,4221,18,55379.52,40358.76,15020.76,Credit Card
+ORD100129,15/03/2024,South,Karnataka,Furniture,Dining Table,,Retail,Online,11,22446,29,175303.26,116748.08,58555.18,UPI
+ORD100130,20/09/2023,South,Telangana,Furniture,Dining Table,Amit Sharma,Small Business,Online,13,22389,26,215382.18,133784.66,81597.52,Net Banking
+ORD100131,04/04/2025,East,Odisha,Furniture,Wardrobe,Vivek Kumar,Corporate,In-Store,13,34458,23,344924.58,252316.89,92607.69,UPI
+ORD100132,05/06/2023,Central,Chhattisgarh,Apparel,Men's T-Shirt,Anjali Jain,Retail,Online,47,878,22,32187.48,21329.77,10857.71,Cash
+ORD100133,01/12/2024,East,West Bengal,Furniture,Office Chair,Vivek Kumar,Corporate,In-Store,5,3612,24,13725.6,10078.54,3647.06,Cash
+ORD100134,05/12/2025,South,Tamil Nadu,Apparel,Men's T-Shirt,Manoj Verma,Retail,In-Store,46,853,21,30998.02,20537.8,10460.22,Credit Card
+ORD100135,20/02/2023,West,Gujarat,Furniture,Wardrobe,Ritu Patel,Corporate,Online,18,22141,18,326801.16,231923.96,94877.2,Net Banking
+ORD100136,23/04/2024,South,Telangana,Apparel,Women's Kurti,Arjun Singh,Corporate,In-Store,37,2156,5,75783.4,51119.67,24663.73,Credit Card
+ORD100137,07/01/2023,South,Tamil Nadu,Home & Kitchen,Cookware Set,Rahul Verma,Retail,Online,10,4658,10,41922.0,26413.5,15508.5,UPI
+ORD100138,17/02/2024,West,Gujarat,Groceries,Cooking Oil 5L,Manoj Verma,Corporate,Distributor,13,1350,28,12636.0,8461.36,4174.64,Credit Card
+ORD100139,09/08/2023,North,Haryana,Home & Kitchen,Air Fryer,Nisha Yadav,Retail,Distributor,37,4267,7,146827.47,100499.25,46328.22,UPI
+ORD100140,20/04/2024,West,Rajasthan,Electronics,Wireless Earbuds,Sneha Jain,Corporate,In-Store,17,4899,26,61629.42,43989.8,17639.62,Credit Card
+ORD100141,25/02/2023,East,West Bengal,Electronics,Smart LED TV 43-inch,Pankaj Gupta,Corporate,Distributor,12,40027,1,475520.76,328805.78,146714.98,Net Banking
+ORD100142,07/12/2024,Central,Chhattisgarh,Apparel,Women's Kurti,Anjali Jain,Corporate,Online,18,2890,5,49419.0,30017.07,19401.93,Credit Card
+ORD100143,08/10/2023,South,Tamil Nadu,Furniture,Dining Table,Ankit Kumar,Corporate,In-Store,37,19958,13,642448.02,475612.15,166835.87,Cash
+ORD100144,19/11/2024,North,Delhi,Electronics,Laptop,Aarti Mishra,Corporate,Distributor,32,33077,27,772678.72,465743.19,306935.53,Net Banking
+ORD100145,10/06/2023,East,Odisha,Electronics,Wireless Earbuds,Priya Singh,Corporate,In-Store,30,4778,16,120405.6,80616.08,39789.52,Cash
+ORD100146,11-2025,North,Haryana,Furniture,Office Chair,Ankit Kumar,Small Business,Online,38,5433,19,167227.74,103407.41,63820.33,Credit Card
+ORD100147,05/12/2024,South,Tamil Nadu,Apparel, Jeans ,Ankit Kumar,Corporate,Distributor,49,3302,12,142382.24,87137.0,55245.24,Credit Card
+ORD100148,01/01/2025,Central,Uttar Pradesh,Furniture,Wardrobe,,Corporate,Distributor,36,33171,2,1170272.88,803378.14,366894.74,Cash
+ORD100149,19/01/2025,West,Rajasthan,Home & Kitchen,Mixer Grinder,Swati Chauhan,Corporate,In-Store,42,3701,19,125908.02,76338.74,49569.28,Cash
+ORD100150,05/05/2022,North,Haryana,Furniture,Dining Table,Manoj Verma,Corporate,Distributor,46,15626,17,596600.68,439543.43,157057.25,Credit Card
+ORD100151,26/10/2024,East,Odisha,Groceries,Cooking Oil 5L,Neha Gupta,Retail,In-Store,19,1453,11,24570.23,17161.39,7408.84,UPI
+ORD100152,18/08/2024,West,Maharashtra,Furniture,Wardrobe,Swati Chauhan,Corporate,Distributor,6,52751,9,288020.46,208503.42,79517.04,Credit Card
+ORD100153,25/03/2023,East,Bihar,Electronics,Laptop,Sunita Sharma,Retail,In-Store,4,48469,28,139590.72,85448.86,54141.86,Credit Card
+ORD100154,10-2025,West,Gujarat,Groceries,Cooking Oil 5L,Sandeep Yadav,Retail,Online,46,1208,13,48344.16,29226.5,19117.66,Credit Card
+ORD100155,21/05/2023,North,Delhi,Furniture,Dining Table,Vivek Kumar,Corporate,Online,50,49581,23,1908868.5,1235782.38,673086.12,Net Banking
+ORD100156,23/05/2024,North,Haryana,Electronics,Laptop,Vikas Patel,Retail,Online,42,43945,9,1679577.9,1153352.87,526225.03,Net Banking
+ORD100157,12/07/2023,East,Bihar,Groceries,Basmati Rice 10kg,Nisha Yadav,Corporate,In-Store,11,1123,3,11982.41,8979.23,3003.18,Credit Card
+ORD100158,23/02/2022,North,Haryana,Apparel,Men's T-Shirt,Sandeep Yadav,Corporate,Distributor,39,454,14,15227.16,10667.77,4559.39,Cash
+ORD100159,02/10/2024,North,Haryana,Groceries,Cooking Oil 5L,Megha Gupta,Corporate,In-Store,43,1037,0,44591.0,28933.98,15657.02,Cash
+ORD100160,21-May-2024,South,Tamil Nadu,Groceries,Tea Pack,Vivek Kumar,Corporate,Distributor,11,415,27,3332.45,2023.56,1308.89,Cash
+ORD100161,09/12/2023,East,Bihar,Home & Kitchen,Air Fryer,Aarti Mishra,Corporate,In-Store,35,6493,1,224982.45,163383.43,61599.02,UPI
+ORD100162,09/10/2023,North,Punjab,Groceries,Cooking Oil 5L,Sneha Jain,Corporate,In-Store,28,1150,11,28658.0,19682.83,8975.17,Credit Card
+ORD100163,06/12/2023,East,Bihar,Furniture,Dining Table,Priya Singh,Retail,Distributor,43,32234,,1081128.36,723023.54,358104.82,Cash
+ORD100164,21/10/2023,Central,Chhattisgarh,Groceries,Cooking Oil 5L,Ankit Kumar,Retail,In-Store,6,992,15,5059.2,3197.07,1862.13,Net Banking
+ORD100165,21/07/2025,West,Gujarat,Apparel,Men's T-Shirt,Ankit Kumar,Corporate,Distributor,2,641,,1269.18,859.41,409.77,Net Banking
+ORD100166,25/08/2024,South,Karnataka,Home & Kitchen,Cookware Set,Amit Sharma,Small Business,Distributor,46,2187,21,79475.58,54877.01,24598.57,UPI
+ORD100167,01/04/2024,South,Tamil Nadu,Apparel,Jeans,Pooja Mishra,Corporate,Distributor,38,3960,22,117374.4,82633.56,34740.84,UPI
+ORD100168,25/11/2024,East,Bihar,Apparel,Women's Kurti,Rahul Verma,Small Business,In-Store,35,1467,13,44670.15,32477.3,12192.85,Credit Card
+ORD100169,25/11/2024,South,Tamil Nadu,Apparel,Women's Kurti,Rahul Verma,Corporate,Distributor,37,2324,1,85128.12,57657.44,27470.68,UPI
+ORD100170,22/09/2025,North,Haryana,Furniture,Office Chair,Sunita Sharma,Corporate,In-Store,42,9181,21,304625.58,191151.88,113473.7,UPI
+ORD100171,18/12/2022,North,Delhi,Apparel,Men's T-Shirt,Kavita Tiwari,Small Business,Distributor,27,865,20,18684.0,12115.09,6568.91,UPI
+ORD100172,04/10/2024,Central,Madhya Pradesh,Apparel,Jeans,Pankaj Gupta,Corporate,Online,43,4708,27,147784.12,107533.61,40250.51,Credit Card
+ORD100173,24/09/2025,Central,Uttar Pradesh,Electronics,Bluetooth Speaker,Pankaj Gupta,Corporate,Online,28,3738,21,82684.56,60206.58,22477.98,UPI
+ORD100174,21/02/2024,Central,Uttar Pradesh,Furniture,Wardrobe,Neha Gupta,Corporate,Online,36,40521,8,1342055.52,834103.29,507952.23,UPI
+ORD100175,04/11/2024,North,Punjab,Apparel,Jeans,Kavita Tiwari,Corporate,Online,47,3003,26,104444.34,75427.37,29016.97,UPI
+ORD100176,16/11/2023,East,West Bengal,Furniture,Wardrobe,Neha Gupta,Retail,Distributor,6,49803,16,251007.12,166649.29,84357.83,Net Banking
+ORD100177,22/09/2022,North,Punjab,Furniture,Dining Table,Anjali Jain,Retail,Distributor,50,11570,9,526435.0,385934.99,140500.01,Credit Card
+ORD100178,21/08/2024,Central,Madhya Pradesh,Furniture,Office Chair,Pooja Mishra,Small Business,Distributor,31,4475,16,116529.0,72206.93,44322.07,Credit Card
+ORD100179,18/12/2023,West,Gujarat,Apparel,Jeans,Pooja Mishra,Small Business,Online,11,4410,29,34442.1,24576.34,9865.76,Cash
+ORD100180,04/05/2022,Central,Chhattisgarh,Apparel,Jeans,Amit Sharma,Corporate,In-Store,34,3205,17,90445.1,60440.74,30004.36,Net Banking
+ORD100181,17/10/2025,South,Karnataka,Furniture,Dining Table,Swati Chauhan,Retail,Distributor,21,14965,26,232556.1,142101.45,90454.65,UPI
+ORD100182,19/12/2025,South,Karnataka,Groceries,Tea Pack,Sneha Jain,Small Business,Distributor,30,287,5,8179.5,4981.84,3197.66,UPI
+ORD100183,26/04/2025,North,Punjab,Furniture,Dining Table,Aarti Mishra,Retail,In-Store,44,33940,12,1314156.8,812940.7,501216.1,Credit Card
+ORD100184,17/04/2025,West,Gujarat,Furniture,Office Chair,Aarti Mishra,Corporate,Online,36,6105,9,199999.8,120049.84,79949.96,Cash
+ORD100185,18/06/2023,North,Haryana,Groceries,Basmati Rice 10kg,Pooja Mishra,Corporate,Online,47,846,12,34990.56,24779.67,10210.89,UPI
+ORD100186,08/06/2022,East,Bihar,Apparel,Men's T-Shirt,Ankit Kumar,Retail,Distributor,33,507,26,12380.94,8698.32,3682.62,Credit Card
+ORD100187,10/06/2025,South,Tamil Nadu,Apparel,Men's T-Shirt,Aarti Mishra,Corporate,In-Store,26,757,3,19091.54,11580.34,7511.2,Cash
+ORD100188,21/10/2024,South,Tamil Nadu,Electronics,Smart LED TV 43-inch,Nitin Saxena,Corporate,Online,9,39339,3,343429.47,250693.1,92736.37,Net Banking
+ORD100189,06/07/2024,North,Delhi,Apparel,Men's T-Shirt,Ankit Kumar,Retail,Online,22,999,7,20439.54,14540.17,5899.37,Credit Card
+ORD100190,05/03/2022,West,Gujarat,Electronics,Wireless Earbuds,Deepak Sharma,Small Business,Distributor,41,3083,24,96066.28,68258.38,27807.9,Credit Card
+ORD100191,12/05/2022,West,Gujarat,Apparel,Women's Kurti,Pankaj Gupta,Retail,Distributor,9,2763,22,19396.26,11943.86,7452.4,Net Banking
+ORD100192,13/12/2023,East,Bihar,Home & Kitchen,Mixer Grinder,Rahul Verma,Retail,Online,41,2738,1,111135.42,71289.54,39845.88,Net Banking
+ORD100193,15/11/2025,Central,Chhattisgarh,Electronics,Wireless Earbuds,Nisha Yadav,Retail,Distributor,45,2741,25,92508.75,59217.59,33291.16,Credit Card
+ORD100194,20/05/2023,South,Karnataka,Furniture,Dining Table,Rahul Verma,Small Business,In-Store,45,18775,27,616758.75,442083.14,174675.61,UPI
+ORD100195,07/04/2024,West,Gujarat,Apparel,Men's T-Shirt,Megha Gupta,Small Business,In-Store,43,901,12,34093.84,25276.36,8817.48,Net Banking
+ORD100196,03/03/2022,Central,Uttar Pradesh,Apparel,Women's Kurti,Vivek Kumar,Small Business,In-Store,6,634,25,2853.0,1911.51,941.49,UPI
+ORD100197,02/05/2022,East,Bihar,Furniture,Wardrobe,Sneha Jain,Small Business,In-Store,8,51649,24,314025.92,193845.44,120180.48,Credit Card
+ORD100198,13/10/2024,West,Maharashtra,Apparel,Men's T-Shirt,Vikas Patel,Small Business,In-Store,34,731,30,17397.8,10887.59,6510.21,Credit Card
+ORD100199,07/12/2024,South,Karnataka,Furniture,Office Chair,Anjali Jain,Retail,Distributor,22,7511,18,135498.44,85984.57,49513.87,Credit Card
+ORD100200,09/04/2023,Central,Uttar Pradesh,Furniture,Wardrobe, Ritu Patel ,Corporate,Online,44,43122,12,1669683.84,1144673.32,525010.52,UPI
+ORD100201,18/11/2025,South,Tamil Nadu,Furniture,Wardrobe,Vivek Kumar,Retail,Distributor,45,33043,4,1427457.6,1050981.51,376476.09,Net Banking
+ORD100202,12/11/2024,West,Gujarat,Furniture,Wardrobe,Sunita Sharma,Retail,Online,44,17970,22,616730.4,461568.46,155161.94,Net Banking
+ORD100203,24/02/2024,South,Tamil Nadu,Home & Kitchen,Air Fryer,Rohit Kumar,Corporate,In-Store,45,4238,15,162103.5,98964.64,63138.86,Cash
+ORD100204,23/02/2025,Central,Madhya Pradesh,Apparel,Jeans,Rahul Verma,Retail,In-Store,3,3958,29,8430.54,6241.42,2189.12,Net Banking
+ORD100205,22/10/2022,West,Rajasthan,Home & Kitchen,Mixer Grinder,Aarti Mishra,Retail,Online,15,4057,11,54160.95,34025.5,20135.45,UPI
+ORD100206,18/11/2023,North,Haryana,Apparel,Men's T-Shirt,Vikas Patel,Corporate,Online,8,850,1,6732.0,4196.06,2535.94,Cash
+ORD100207,01/05/2025,South,Telangana,Electronics,Bluetooth Speaker,Ritu Patel,Corporate,Online,21,842,29,12554.22,8424.72,4129.5,Cash
+ORD100208,13/10/2022,South,Telangana,Electronics,Wireless Earbuds,Amit Sharma,Retail,Distributor,34,4318,28,118705.16,77309.97,28394.67,UPI
+ORD100209,24/12/2025,East,Bihar,Electronics,Bluetooth Speaker,Pooja Mishra,Small Business,In-Store,42,962,24,30707.04,19634.27,11072.77,UPI
+ORD100210,22/12/2023,East,Bihar,Groceries,Basmati Rice 10kg,Megha Gupta,Retail,Online,12,944,23,8722.56,5284.71,3437.85,Credit Card
+ORD100211,26/10/2024,North,Haryana,Furniture,Wardrobe,Manoj Verma,Small Business,Distributor,9,34875,6,295042.5,213998.52,81043.98,Net Banking
+ORD100212,18/12/2025,Central,Madhya Pradesh,Home & Kitchen,Mixer Grinder,Rahul Verma,Retail,Online,12,4154,2,48851.04,32318.68,16532.36,Credit Card
+ORD100213,02/12/2024,Central,Uttar Pradesh,Apparel,Men's T-Shirt,Priya Singh,Corporate,In-Store,13,525,7,6347.25,4506.43,1840.82,Net Banking
+ORD100214,26/08/2024,West,Maharashtra,Furniture,Office Chair,Vikas Patel,Corporate,Online,1,8185,20,6548.0,4360.68,2187.32,Credit Card
+ORD100215,06/05/2024,Central,Madhya Pradesh,Electronics,Bluetooth Speaker,Nitin Saxena,Retail,Distributor,50,4302,17,178533.0,110137.62,68395.38,Cash
+ORD100216,07/07/2024,South,Telangana,Electronics,Wireless Earbuds,Swati Chauhan,Small Business,Online,44,1063,19,37885.32,26288.08,11597.24,Cash
+ORD100217,09/10/2025,Central,Chhattisgarh,Electronics,Laptop,Shreya Singh,Small Business,In-Store,36,36387,2,1283733.36,834843.09,448890.27,Credit Card
+ORD100218,18/12/2022,East,West Bengal,Apparel,Jeans,Nisha Yadav,Retail,In-Store,12,4685,17,46662.6,33684.65,12977.95,Cash
+ORD100219,26/03/2025,South,Karnataka,Home & Kitchen,Air Fryer,Arjun Singh,Small Business,Online,20,12549,12,220862.4,143774.26,77088.14,Credit Card
+ORD100220,01/10/2022,Central,Chhattisgarh,Groceries,Basmati Rice 10kg,Nitin Saxena,Small Business,In-Store,7,1341,20,7509.6,4838.6,2671.0,Cash
+ORD100221,01/10/2025,North,Punjab,Home & Kitchen,Mixer Grinder,Vikas Patel,Retail,Distributor,21,3688,16,65056.32,39267.33,25788.99,UPI
+ORD100222,08/04/2022,North,Delhi,Apparel,Women's Kurti,Amit Sharma,Corporate,In-Store,29,2937,26,63028.02,44495.62,18532.4,Net Banking
+ORD100223,07/11/2023,Central,Uttar Pradesh,Home & Kitchen,Air Fryer,Amit Sharma,Small Business,Online,16,11788,22,147114.24,96888.31,50225.93,UPI
+ORD100224,26/12/2025,Central,Madhya Pradesh,Apparel,Men's T-Shirt,Priya Singh,Retail,Distributor,26,325,7,7858.5,5021.34,2837.16,Credit Card
+ORD100225,09/01/2023,Central,Uttar Pradesh,Electronics,Smart LED TV 43-inch,Amit Sharma,Retail,Distributor,1,48860,19,39576.6,26420.06,13156.54,UPI
+ORD100226,19/01/2024,West,Rajasthan,Apparel,Men's T-Shirt,Pankaj Gupta,Retail,Online,46,959,6,41467.16,29413.66,12053.5,Cash
+ORD100227,12/07/2022,Central,Uttar Pradesh,Electronics,Bluetooth Speaker,Deepak Sharma,Corporate,Online,32,3123,7,92940.48,60802.96,32137.52,Credit Card
+ORD100228,07/12/2025,North,Punjab,Furniture,Office Chair,Vivek Kumar,Corporate,Distributor,48,11371,20,436646.4,319842.71,116803.69,Cash
+ORD100229,14/08/2022,North,Haryana,Furniture,Dining Table,Ritu Patel,Corporate,Online,19,30169,21,452836.69,334490.44,118346.25,Cash
+ORD100230,08/12/2025,North,Punjab,Apparel,Men's T-Shirt,Shreya Singh,Retail,Distributor,3,711,6,2005.02,1224.84,780.18,Credit Card
+ORD100231,04/10/2022,South,Telangana,Home & Kitchen,Cookware Set,Amit Sharma,Corporate,Distributor,40,3146,3,122064.8,80010.36,42054.44,Net Banking
+ORD100232,03/12/2025,Central,Madhya Pradesh,Home & Kitchen,Cookware Set,Manoj Verma,Small Business,Online,3,6711,1,19931.67,13286.7,6644.97,UPI
+ORD100233,13/12/2025,West,Maharashtra,Groceries,Cooking Oil 5L,Sandeep Yadav,Corporate,In-Store,34,1417,11,42878.42,26505.37,16373.05,Credit Card
+ORD100234,15/11/2022,East,Bihar,Apparel,Women's Kurti,Sunita Sharma,Corporate,Distributor,9,1544,9,12645.36,7975.41,4669.95,Net Banking
+ORD100235,19/12/2022,Central,Uttar Pradesh,Home & Kitchen,Cookware Set,Nisha Yadav,Corporate,Distributor,47,6960,22,255153.6,176947.45,78206.15,Net Banking
+ORD100236,01/12/2025,Central,Chhattisgarh,Furniture,Dining Table,Neha Gupta,Corporate,Online,43,26380,1,1122996.6,819401.28,303595.32,Cash
+ORD100237,25/09/2022,East,West Bengal,Electronics,Laptop,Rahul Verma,Small Business,Online,26,33452,20,695801.6,511330.29,184471.31,Cash
+ORD100238,06/05/2024,North,Punjab,Home & Kitchen,Air Fryer,Anjali Jain,Small Business,Distributor,37,3730,4,132489.6,91693.44,40796.16,Cash
+ORD100239,04/07/2024,North,Punjab,Electronics,Bluetooth Speaker,Aarti Mishra,Small Business,Online,41,2355,18,79175.1,49198.05,29977.05,UPI
+ORD100240,15/11/2023,North,Haryana,Groceries,Tea Pack,Amit Sharma,Corporate,Online,48,213,21,8076.96,5948.22,2128.74,Credit Card
+ORD100241,22/01/2024,East,Odisha,Groceries,Tea Pack,Neha Gupta,Retail,Online,47,351,12,14517.36,8868.6,5648.76,Cash
+ORD100242,16/02/2025,West,Maharashtra,Home & Kitchen,Mixer Grinder,Kavita Tiwari,Corporate,Distributor,23,3836,22,68817.84,42140.39,26677.45,UPI
+ORD100243,13/10/2025,West,Rajasthan,Apparel,Jeans,Deepak Sharma,Corporate,In-Store,38,1715,6,61259.8,38279.55,22980.25,Cash
+ORD100244,22/08/2025,North,Delhi,Furniture,Wardrobe,Priya Singh,Retail,In-Store,50,46257,23,1780894.5,1205825.49,575069.01,UPI
+ORD100245,24/11/2023,North,Haryana,Furniture,Office Chair,Swati Chauhan,Corporate,Distributor,20,5098,24,77489.6,55133.75,22355.85,Net Banking
+ORD100246,10/03/2024,South,Tamil Nadu,Groceries,Basmati Rice 10kg,Vivek Kumar,Retail,In-Store,32,1384,6,41630.72,29627.62,12003.1,Cash
+ORD100247,27/12/2023,North,Punjab,Electronics,Laptop,Shreya Singh,Corporate,Online,9,30202,18,222890.76,159698.1,63192.66,UPI
+ORD100248,16/11/2022,Central,Uttar Pradesh,Apparel,Jeans,Priya Singh,Retail,In-Store,11,2271,12,21983.28,14970.82,7012.46,Credit Card
+ORD100249,06/12/2025,Central,Chhattisgarh,Apparel,Women's Kurti,Rohit Kumar,Corporate,In-Store,50,2287,20,91480.0,59007.06,32472.94,UPI
+ORD100250,01/12/2023,North,Delhi,Furniture,Wardrobe,Pankaj Gupta,Retail,Distributor,37,49507,19,1483724.79,964917.5,518807.29,Cash
+ORD100251,16/04/2023,North,Delhi,Electronics,Wireless Earbuds,Manoj Verma,Small Business,In-Store,22,2644,8,53514.56,33484.3,20030.26,Net Banking
+ORD100252,19/02/2024,North,Haryana,Home & Kitchen,Mixer Grinder,Manoj Verma,Retail,Distributor,43,1811,29,55289.83,34668.02,20621.81,Credit Card
+ORD100253,14/10/2023,South,Tamil Nadu,Electronics,Smart LED TV 43-inch,Shreya Singh,Corporate,Distributor,7,27719,6,182391.02,125096.69,57294.33,Net Banking
+ORD100254,01/01/2025,South,Tamil Nadu,Groceries,Basmati Rice 10kg,Vivek Kumar,Small Business,Online,22,1048,6,21672.64,13252.22,8420.42,Cash
+ORD100255,27/06/2022,North,Punjab,Home & Kitchen,Cookware Set,Amit Sharma,Corporate,Online,13,3403,18,36275.98,23935.99,12339.99,UPI
+ORD100256,23/03/2025,East,Bihar, APPAREL ,Men's T-Shirt,Manoj Verma,Corporate,Distributor,43,406,28,12569.76,8529.31,4040.45,Cash
+ORD100257,02/05/2025,East,Odisha,Home & Kitchen,Air Fryer,Aarti Mishra,Small Business,Online,25,4902,2,120099.0,75333.58,44765.42,Credit Card
+ORD100258,20/05/2022,South,Telangana,Home & Kitchen,Mixer Grinder,Pooja Mishra,Retail,Online,47,4168,5,186101.2,119036.12,67065.08,Cash
+ORD100259,17/12/2023,Central,Chhattisgarh,Electronics,Bluetooth Speaker,Megha Gupta,Small Business,In-Store,45,2485,0,111825.0,73882.54,37942.46,Credit Card
+ORD100260,13/02/2022,North,Haryana,Groceries,Tea Pack,Shreya Singh,Corporate,Online,40,321,28,9244.8,6416.13,2828.67,Net Banking
+ORD100261,26/09/2025,South,Tamil Nadu,Apparel,Jeans,Neha Gupta,Retail,In-Store,1,3955,5,3757.25,2644.53,1112.72,Credit Card
+ORD100262,25/01/2025,South,Tamil Nadu,Home & Kitchen,Air Fryer,Vikas Patel,Corporate,In-Store,42,7349,8,283965.36,187970.55,95994.81,UPI
+ORD100263,07/11/2025,East,Odisha,Furniture,Wardrobe,Manoj Verma,Retail,In-Store,11,33972,16,313901.28,198525.68,115375.6,UPI
+ORD100264,15/04/2024,Central,Madhya Pradesh,Apparel,Men's T-Shirt,Ankit Kumar,Retail,In-Store,23,304,21,5523.68,3821.15,1702.53,Cash
+ORD100265,10/05/2025,East,Odisha,Furniture,Office Chair,Kavita Tiwari,Retail,Distributor,26,8950,18,190814.0,124869.27,65944.73,UPI
+ORD100266,23/08/2024,North,Haryana,Home & Kitchen,Cookware Set,Nitin Saxena,Retail,In-Store,26,1696,6,41450.24,27154.32,14295.92,Credit Card
+ORD100267,13/08/2023,Central,Chhattisgarh,Apparel,Women's Kurti,Sandeep Yadav,Corporate,Distributor,32,748,18,19627.52,12455.06,7172.46,Credit Card
+ORD100268,27/02/2025,North,Haryana,Furniture,Office Chair,Shreya Singh,Corporate,Online,36,10615,2,374497.2,253920.3,120576.9,Net Banking
+ORD100269,18/10/2024,South,Telangana, FURNITURE ,Wardrobe,Sunita Sharma,Small Business,Distributor,44,49733,0,2188252.0,1609132.29,579119.71,Credit Card
+ORD100270,25/11/2023,West,Maharashtra,Groceries,Cooking Oil 5L,Arjun Singh,Small Business,Online,10,628,0,6280.0,4007.03,2272.97,Net Banking
+ORD100271,12/08/2024,North,Haryana,Electronics,Bluetooth Speaker,Amit Sharma,Small Business,Distributor,6,3616,7,20177.28,12220.62,7956.66,UPI
+ORD100272,14/04/2022,South,Telangana,Home & Kitchen,Mixer Grinder,Neha Gupta,Corporate,Online,20,4073,7,75757.8,53526.59,22231.21,UPI
+ORD100273,25/04/2022,South,Karnataka,Electronics,Wireless Earbuds,Pankaj Gupta,Retail,In-Store,5,4836,2,23696.4,17588.32,6108.08,UPI
+ORD100274,14/10/2024,East,Odisha,Furniture,Office Chair,Nisha Yadav,Retail,Online,29,11434,27,242057.78,148909.04,93148.74,Cash
+ORD100275,11/07/2023,Central,Chhattisgarh,Electronics,Laptop,Vivek Kumar,Corporate,Online,49,46092,21,1784221.32,1300120.64,484100.68,UPI
+ORD100276,23/11/2024,North,Punjab,Electronics,Smart LED TV 43-inch,Pooja Mishra,Retail,Online,33,19049,10,565755.3,367909.29,197846.01,Cash
+ORD100277,03/11/2023,East,West Bengal,Furniture,Office Chair,Rohit Kumar,Retail,Online,5,7738,22,30178.2,20541.52,9636.68,Net Banking
+ORD100278,18/06/2022,South,Telangana,Electronics,Smart LED TV 43-inch,Rohit Kumar,Retail,In-Store,47,40446,21,1501759.98,1068712.97,433047.01,Net Banking
+ORD100279,25/05/2023,Central,Uttar Pradesh,Electronics,Bluetooth Speaker,Amit Sharma,Retail,Distributor,14,4571,11,56954.66,39300.02,17654.64,Cash
+ORD100280,19/10/2024,East,West Bengal,Furniture,Dining Table,,Small Business,Online,31,41885,7,1207544.55,766776.99,440767.56,UPI
+ORD100281,22/02/2022,West,Maharashtra,Electronics,Wireless Earbuds,Neha Gupta,Retail,In-Store,12,4330,3,50401.2,33040.23,17360.97,Credit Card
+ORD100282,13/01/2024,Central,Uttar Pradesh,Furniture,Office Chair,Aarti Mishra,Retail,In-Store,15,3122,13,40742.1,26061.99,14680.11,Net Banking
+ORD100283,12/06/2023,East,West Bengal,Electronics,Wireless Earbuds,Sneha Jain,Retail,Online,17,1317,6,21045.66,13316.28,7729.38,Cash
+ORD100284,08/08/2024,West,Gujarat,Electronics,Wireless Earbuds,Pankaj Gupta,Corporate,Distributor,4,4021,2,15762.32,10483.46,5278.86,Net Banking
+ORD100285,12/04/2022,West,Maharashtra,Apparel,Men's T-Shirt,Nitin Saxena,Retail,In-Store,23,1166,24,20381.68,12383.76,7997.92,UPI
+ORD100286,12/12/2022,Central,Madhya Pradesh,Groceries,Cooking Oil 5L,Arjun Singh,Corporate,Distributor,47,916,27,31427.96,22034.63,9393.33,UPI
+ORD100287,17/12/2024,North,Haryana,Groceries,Basmati Rice 10kg,Arjun Singh,Small Business,Online,14,1610,1,22314.6,14299.24,8015.36,Cash
+ORD100288,02-2024,East,Bihar,Groceries,Cooking Oil 5L,Vikas Patel,Retail,Online,42,750,6,29610.0,20841.65,8768.35,Credit Card
+ORD100289,12/01/2025,West,Rajasthan,Groceries,Cooking Oil 5L,Arjun Singh,Corporate,In-Store,24,987,2,23214.24,16651.4,6562.84,Cash
+ORD100290,28/10/2022,South,Tamil Nadu,Groceries,Cooking Oil 5L,Amit Sharma,Small Business,Distributor,12,"₹1,498.00",21,14201.04,8780.07,5420.97,Net Banking
+ORD100291,26/05/2022,East,West Bengal,Apparel,Jeans,Vivek Kumar,Corporate,In-Store,10,938,17,7785.4,4826.54,2958.86,Credit Card
+ORD100292,01/11/2025,Central,Chhattisgarh,Groceries,Tea Pack,Nitin Saxena,Retail,In-Store,42,102,7,3984.12,2908.04,1076.08,Cash
+ORD100293,05/12/2023,North,Delhi,Furniture,Wardrobe,Amit Sharma,Retail,Online,21,41686,14,752849.16,507791.93,245057.23,Credit Card
+ORD100294,27/08/2022,East,West Bengal,Home & Kitchen,Cookware Set,Pankaj Gupta,Small Business,Online,34,5433,4,177333.12,112901.93,64431.19,Credit Card
+ORD100295,21/10/2025,West,Gujarat,Groceries,Basmati Rice 10kg,Megha Gupta,Retail,Distributor,38,1385,26,38946.2,26707.62,12238.58,UPI
+ORD100296,19/07/2024,North,Haryana,Apparel,Jeans,Pankaj Gupta,Corporate,In-Store,22,2312,26,37639.36,25763.14,11876.22,Cash
+ORD100297,26/02/2024,West,Rajasthan,Groceries,Basmati Rice 10kg,Priya Singh,Corporate,Online,15,1778,25,"₹20,002.50",12785.76,7216.74,UPI
+ORD100298,17/11/2023,South,Tamil Nadu,Home & Kitchen,Cookware Set,Swati Chauhan,Small Business,Distributor,23,3422,26,58242.44,43007.31,15235.13,Credit Card
+ORD100299,01/11/2025,North,Delhi,Electronics,Smart LED TV 43-inch,Deepak Sharma,Corporate,In-Store,11,41580,10,411642.0,277622.92,134019.08,UPI
+ORD100300,28/12/2024,South,Tamil Nadu,Furniture,Office Chair,Anjali Jain,Corporate,Distributor,38,8775,28,240084.0,154675.08,85408.92,Cash
+ORD100301,21/03/2025,West,Gujarat,Apparel,Women's Kurti,Shreya Singh,Retail,In-Store,14,2998,29,29800.12,20857.27,8942.85,Net Banking
+ORD100302,19/12/2023,Central,Madhya Pradesh,Electronics,Smart LED TV 43-inch,Megha Gupta,Retail,Online,42,30454,5,1215114.6,883321.85,331792.75,Cash
+ORD100303,10/02/2024,South,Karnataka,Home & Kitchen,Cookware Set,Sunita Sharma,Corporate,In-Store,32,2841,15,77275.2,49332.82,27942.38,Credit Card
+ORD100304,07/07/2023,North,Punjab,Furniture,Wardrobe,Amit Sharma,Retail,In-Store,39,59658,7,2163795.66,1606353.58,557442.08,UPI
+ORD100305,16/12/2024,Central,Madhya Pradesh,Furniture,Office Chair,Sneha Jain,Retail,Distributor,3,7200,5,20520.0,14431.83,6088.17,UPI
+ORD100306,24/01/2024,East,West Bengal,Groceries,Basmati Rice 10kg,Kavita Tiwari,Retail,Online,23,1124,13,22491.24,14564.13,7927.11,Cash
+ORD100307,07/12/2022,East,Odisha,Groceries,Basmati Rice 10kg,Arjun Singh,Corporate,Online,23,944,27,15849.76,11563.31,4286.45,Credit Card
+ORD100308,12/11/2022,East,West Bengal,Furniture,Wardrobe,Vivek Kumar,Small Business,In-Store,48,16976,18,668175.36,401020.89,267154.47,UPI
+ORD100309,03/04/2025,West,Maharashtra,Furniture,Wardrobe,Ritu Patel,Retail,Online,29,48617,26,1043320.82,701565.28,341755.54,UPI
+ORD100310,28/04/2025,South,Karnataka,Furniture,Dining Table,Arjun Singh,Small Business,Online,48,14550,9,635544.0,428692.17,206851.83,Credit Card
+ORD100311,22/10/2025,South,Tamil Nadu,Home & Kitchen,Mixer Grinder,Sandeep Yadav,Corporate,In-Store,38,2993,21,89849.86,56564.22,33285.64,Cash
+ORD100312,14/06/2023,East,Bihar,Groceries,Basmati Rice 10kg,Anjali Jain,Retail,Online,48,1749,11,74717.28,46933.19,27784.09,Cash
+ORD100313,10/08/2025,Central,Uttar Pradesh,Electronics,Smart LED TV 43-inch,Kavita Tiwari,Retail,In-Store,6,25372,16,127874.88,84298.0,43576.88,Credit Card
+ORD100314,02/04/2025,West,Maharashtra,Groceries,Tea Pack,Pankaj Gupta,Small Business,Distributor,18,509,27,6688.26,4219.19,2469.07,Credit Card
+ORD100315,22/10/2025,East,Bihar,Home & Kitchen,Cookware Set,Neha Gupta,Small Business,In-Store,13,2228,25,21723.0,13890.89,7832.11,Credit Card
+ORD100316,08/12/2023,East,Odisha,Electronics,Wireless Earbuds,Sunita Sharma,Corporate,Online,29,3018,8,80520.24,57919.62,22600.62,Credit Card
+ORD102090,28/01/2022,East,Bihar,Apparel,Women's Kurti,Sunita Sharma,Retail,In-Store,41,615,19,20424.15,12737.95,7686.2,Credit Card
+ORD100318,23/12/2022,South,Tamil Nadu,Furniture,Office Chair,Priya Singh,Retail,Distributor,13,3966,10,46402.2,33856.18,12546.02,Credit Card
+ORD100319,19/03/2023,North,Punjab,Electronics,Laptop,Anjali Jain,Small Business,Distributor,16,40174,22,501371.52,332980.18,168391.34,Credit Card
+ORD100320,21/12/2025,Central,Chhattisgarh,Groceries,Basmati Rice 10kg,Shreya Singh,Corporate,Distributor,20,886,28,12758.4,9313.41,3444.99,UPI
+ORD100321,16/02/2022,Central,Chhattisgarh,Furniture,Wardrobe,Nitin Saxena,Retail,Distributor,47,18307,10,774386.1,477993.77,296392.33,UPI
+ORD100322,09/09/2024,East,Bihar,Home & Kitchen,Air Fryer,Sunita Sharma,Retail,Distributor,10,9319,16,78279.6,49392.73,28886.87,Cash
+ORD100323,15/07/2024,Central,Uttar Pradesh,Electronics,Bluetooth Speaker,Vivek Kumar,Small Business,Online,18,1683,16,25446.96,16958.62,8488.34,Credit Card
+ORD100324,23/11/2025,South,Tamil Nadu,Apparel,Women's Kurti,Sneha Jain,Corporate,Online,11,1736,2,18714.08,13909.22,4804.86,UPI
+ORD100325,01/08/2024,North,Delhi,Home & Kitchen,Mixer Grinder,Sunita Sharma,Small Business,In-Store,12,3250,25,29250.0,17843.43,11406.57,UPI
+ORD100326,07/04/2024,Central,Uttar Pradesh,Groceries,Cooking Oil 5L,Pooja Mishra,Retail,Distributor,2,902,29,1280.84,839.66,441.18,Cash
+ORD100327,27/08/2025,West,Rajasthan,Electronics,Wireless Earbuds,Vikas Patel,Corporate,In-Store,17,3568,21,47918.24,29871.89,18046.35,Credit Card
+ORD100328,01-2025,Central,Uttar Pradesh,Groceries,Tea Pack,Anjali Jain,Small Business,Distributor,38,536,5,19349.6,12478.72,6870.88,Credit Card
+ORD100329,19/12/2024,South,Karnataka,Home & Kitchen,Air Fryer,Priya Singh,Retail,Online,12,14780,30,124152.0,76730.9,47421.1,UPI
+ORD100330,13/05/2023,South,Tamil Nadu,Home & Kitchen,Air Fryer, Vivek Kumar ,Small Business,Distributor,4,13376,5,50828.8,31652.63,19176.17,Cash
+ORD100331,22/03/2023,North,Delhi,Furniture,Dining Table,Deepak Sharma,Corporate,Distributor,13,23546,19,247939.38,181539.61,66399.77,Net Banking
+ORD100332,09/04/2025,North,Punjab,Groceries,Cooking Oil 5L,Shreya Singh,Small Business,In-Store,30,611,5,17413.5,12784.73,4628.77,Net Banking
+ORD100333,16/02/2023,North,Delhi, APPAREL ,Jeans,Rohit Kumar,Retail,Distributor,14,3180,27,32499.6,23257.53,9242.07,Cash
+ORD100334,18/10/2023,East,Bihar, APPAREL ,Jeans,Ankit Kumar,Corporate,Distributor,41,4054,19,134633.34,82360.51,52272.83,Credit Card
+ORD100335,12/01/2023,Central,Uttar Pradesh,Electronics,Wireless Earbuds,Nitin Saxena,Small Business,Distributor,11,625,11,6118.75,4183.8,1934.95,Cash
+ORD100336,25/12/2024,North,Punjab,Apparel,Men's T-Shirt,Megha Gupta,Corporate,Distributor,43,544,7,21754.56,14073.32,7681.24,Cash
+ORD100337,06/08/2025,Central,Madhya Pradesh,Furniture,Dining Table,Ritu Patel,Corporate,Online,49,17321,1,840241.71,601880.33,238361.38,UPI
+ORD100338,14/02/2025,Central,Uttar Pradesh,Furniture,Wardrobe,Sunita Sharma,Small Business,Online,16,58756,15,799081.6,581592.05,217489.55,Net Banking
+ORD100339,25/10/2025,East,Bihar,Groceries,Basmati Rice 10kg,Kavita Tiwari,Corporate,In-Store,29,1025,16,24969.0,17033.84,7935.16,UPI
+ORD100340,26/12/2024,North,Delhi,Electronics,Laptop,Ankit Kumar,Small Business,Distributor,46,35474,28,1174898.88,820153.04,354745.84,Net Banking
+ORD100341,21/05/2025,North,Delhi,Groceries,Tea Pack,Kavita Tiwari,Corporate,Distributor,25,359,15,7628.75,5273.44,2355.31,Cash
+ORD100342,28/12/2022,East,West Bengal,Electronics,Wireless Earbuds,Rahul Verma,Small Business,Distributor,33,1782,18,48220.92,30771.03,17449.89,Net Banking
+ORD100343,16/07/2022,East,Bihar,Home & Kitchen,Cookware Set,Megha Gupta,Small Business,Distributor,48,5790,14,239011.2,150114.5,88896.7,Cash
+ORD100344,14/04/2024,North,Delhi,Electronics,Smart LED TV 43-inch,Pooja Mishra,Retail,In-Store,24,20416,4,470384.64,352634.29,117750.35,Cash
+ORD100345,06/02/2022,West,Maharashtra,Home & Kitchen,Cookware Set,Nisha Yadav,Retail,Online,20,6973,15,118541.0,79597.7,38943.3,UPI
+ORD100346,14/10/2023,East,West Bengal,Electronics,Wireless Earbuds,Pooja Mishra,Small Business,Online,4,4478,10,16120.8,11868.07,4252.73,Credit Card
+ORD100347,06/12/2025,North,Delhi,Electronics,Laptop,Rohit Kumar,Corporate,In-Store,23,48015,9,1004953.95,703263.4,301690.55,UPI
+ORD100348,20/02/2025,Central,Uttar Pradesh,Electronics,Smart LED TV 43-inch,Vivek Kumar,Retail,Distributor,31,41751,15,1100138.85,728195.89,371942.96,Credit Card
+ORD100349,01/05/2023,South,Karnataka,Electronics,Laptop,Nisha Yadav,Retail,Distributor,13,38259,3,482445.99,351809.91,130636.08,Cash
+ORD100350,03/05/2025,South,Tamil Nadu,Electronics,Bluetooth Speaker,Anjali Jain,Retail,Distributor,33,3302,20,87172.8,56068.13,31104.67,Credit Card
+ORD100351,23/11/2023,North,Punjab,Home & Kitchen,Cookware Set,Deepak Sharma,Corporate,Online,36,2978,16,90054.72,54265.01,35789.71,Net Banking
+ORD100352,09/03/2025,South,Karnataka,Apparel,Jeans,Pooja Mishra,Small Business,Online,20,4168,20,66688.0,40096.15,26591.85,Cash
+ORD100353,26/10/2022,Central,Madhya Pradesh,Home & Kitchen,Mixer Grinder,Anjali Jain,Small Business,Distributor,1,4927,16,4138.68,2975.89,1162.79,Credit Card
+ORD100354,01/03/2025,Central,Uttar Pradesh,Apparel,Women's Kurti,Rohit Kumar,Retail,In-Store,40,1778,29,50495.2,30317.4,20177.8,UPI
+ORD100355,25/12/2025,East,Bihar,Furniture,Office Chair,Pankaj Gupta,Small Business,Online,39,3879,30,105896.7,76706.95,29189.75,UPI
+ORD100356,11/03/2023,South,Tamil Nadu,Apparel,Jeans,Pooja Mishra,Small Business,Distributor,18,1908,3,33313.68,22848.39,10465.29,Net Banking
+ORD100357,22/02/2025,Central,Uttar Pradesh,Home & Kitchen,Mixer Grinder,Ankit Kumar,Retail,Online,27,2086,3,54632.34,35739.26,18893.08,Cash
+ORD100358,23/10/2022,North,Haryana,Electronics,Wireless Earbuds,Sandeep Yadav,Small Business,Distributor,34,3739,17,105514.58,64105.72,41408.86,UPI
+ORD100359,02/04/2023,West,Maharashtra,Groceries,Basmati Rice 10kg,Kavita Tiwari,Corporate,In-Store,36,1530,18,45165.6,31592.24,13573.36,Cash
+ORD100360,24/02/2024,North,Haryana,Electronics,Bluetooth Speaker,Nisha Yadav,Small Business,Distributor,45,4123,27,138530.67,91860.1,43580.45,Cash
+ORD100361,12/05/2024,East,Odisha,Apparel,Women's Kurti,Ankit Kumar,Retail,In-Store,15,732,22,8564.4,6091.39,2473.01,Credit Card
+ORD100362,22/12/2025,South,Telangana,Groceries,Tea Pack,Ankit Kumar,Retail,In-Store,27,490,18,10848.6,6834.28,4014.32,UPI
+ORD100363,24/10/2025,South,Telangana,Electronics,Laptop,Pooja Mishra,Small Business,In-Store,48,47065,0,2259120.0,1622296.45,636823.55,Credit Card
+ORD100364,06/12/2025,North,Delhi,Furniture,Office Chair,Amit Sharma,Small Business,Online,30,8777,5,250144.5,183993.74,66150.76,UPI
+ORD104014,23/11/2023,South,Telangana,Home & Kitchen,Air Fryer,Vivek Kumar,Corporate,Online,8,14024,22,87509.76,61909.06,25600.7,Credit Card
+ORD100366,18/12/2025,East,Odisha,Apparel,Jeans,Ankit Kumar,Retail,Distributor,30,4952,26,109934.4,72097.27,37837.13,UPI
+ORD100367,04/10/2024,Central,Uttar Pradesh,Home & Kitchen,Mixer Grinder,Aarti Mishra,Small Business,Distributor,7,4322,22,23598.12,14281.79,9316.33,Cash
+ORD100368,07/10/2023,West,Rajasthan,Furniture,Office Chair,Sunita Sharma,Small Business,In-Store,7,2506,12,15436.96,10114.51,5322.45,Credit Card
+ORD100369,24/09/2024,East,Bihar,Furniture,Office Chair,Nisha Yadav,Corporate,Online,43,4895,7,195751.05,124979.92,70771.13,Cash
+ORD100370,04-2022,South,Tamil Nadu,Home & Kitchen,Cookware Set,Nisha Yadav,Retail,Online,18,2998,24,41012.64,27883.72,13128.92,Credit Card
+ORD100371,27/10/2025,South,Tamil Nadu,Home & Kitchen,Mixer Grinder,Neha Gupta,Small Business,Online,22,3609,10,71458.2,48441.16,23017.04,Credit Card
+ORD100372,03-2022,Central,Chhattisgarh,Home & Kitchen,Mixer Grinder,Anjali Jain,Corporate,In-Store,22,3803,14,71952.76,53130.17,18822.59,Cash
+ORD100373,18/10/2023,Central,Chhattisgarh,Electronics,Wireless Earbuds,Pooja Mishra,Small Business,Online,43,3983,10,154142.1,93984.8,60157.3,UPI
+ORD100374,16/02/2023,North,Punjab,Furniture,Office Chair,Ankit Kumar,Corporate,In-Store,27,6049,18,133924.86,88892.48,45032.38,Net Banking
+ORD100375,02/09/2024,Central,Uttar Pradesh,Groceries,Basmati Rice 10kg,Neha Gupta,Retail,Distributor,7,772,24,4107.04,2857.8,1249.24,Cash
+ORD100376,18/08/2025,South,Tamil Nadu,Apparel,Jeans,Amit Sharma,Corporate,Online,9,3260,20,23472.0,16265.3,7206.7,Net Banking
+ORD100377,07/08/2025,South,Telangana,Home & Kitchen,Mixer Grinder,Aarti Mishra,Corporate,In-Store,30,3623,0,108690.0,78366.24,30323.76,Cash
+ORD100378,17/11/2024,South,Karnataka,Furniture,Wardrobe,Kavita Tiwari,Corporate,In-Store,34,13238,24,342069.92,229644.86,112425.06,Cash
+ORD100379,19/03/2022,West,Gujarat,Furniture,Office Chair,Megha Gupta,Corporate,Online,26,10668,4,266273.28,188869.69,77403.59,Credit Card
+ORD100380,11/12/2024,North,Punjab,Electronics,Laptop,Ankit Kumar,Retail,Online,9,32504,5,277909.2,170423.16,107486.04,Credit Card
+ORD100381,23/10/2025,Central,Uttar Pradesh,Electronics,Bluetooth Speaker,Anjali Jain,Small Business,Online,17,1727,11,26129.51,17746.02,8383.49,UPI
+ORD100382,09/09/2022,North,Haryana,Apparel,Women's Kurti,Pooja Mishra,Corporate,Distributor,36,2100,7,70308.0,42249.2,28058.8,Net Banking
+ORD100383,07/12/2025,West,Gujarat,Furniture,Dining Table,Sneha Jain,Small Business,In-Store,18,18707,5,319889.7,228137.17,91752.53,Credit Card
+ORD100384,19/08/2025,Central,Madhya Pradesh,Apparel,Men's T-Shirt,Ritu Patel,Retail,In-Store,25,841,12,18502.0,11537.11,6964.89,Cash
+ORD100385,04/09/2023,Central,Madhya Pradesh,Home & Kitchen,Mixer Grinder,Ritu Patel,Corporate,Distributor,20,4036,14,69419.2,47171.97,22247.23,Cash
+ORD100386,08/12/2022,West,Gujarat,Electronics,Bluetooth Speaker,Shreya Singh,Corporate,Distributor,26,4917,21,100995.18,63112.39,37882.79,Credit Card
+ORD100387,23/12/2025,East,Bihar,Electronics,Wireless Earbuds,Priya Singh,Corporate,In-Store,19,3563,13,58896.39,37170.64,21725.75,Net Banking
+ORD100388,11/01/2025,Central,Chhattisgarh,Electronics,Bluetooth Speaker,Sunita Sharma,Small Business,Online,29,1475,7,39780.75,29752.01,10028.74,Credit Card
+ORD100389,12/09/2023,North,Haryana,Home & Kitchen,Mixer Grinder,Ankit Kumar,Retail,Distributor,25,3422,15,72717.5,49586.06,23131.44,UPI
+ORD100390,17/03/2024,South,Telangana,Furniture,Dining Table,Pooja Mishra,Retail,In-Store,44,41785,29,1305363.4,977033.96,328329.44,Net Banking
+ORD100391,11-2023,West,Maharashtra,Furniture,Office Chair,Nitin Saxena,Corporate,Distributor,48,9801,6,442221.12,322403.4,119817.72,Credit Card
+ORD100392,19/11/2025,East,Odisha,Home & Kitchen,Mixer Grinder,Nitin Saxena,Small Business,In-Store,2,2750,17,4565.0,3142.24,1422.76,Credit Card
+ORD100393,02/03/2022,South,Tamil Nadu,Home & Kitchen,Air Fryer,Neha Gupta,Corporate,Online,1,5012,12,4410.56,2895.52,1515.04,UPI
+ORD100394,18/11/2025,Central,Chhattisgarh,Groceries,Tea Pack,Arjun Singh,Corporate,Distributor,17,117,29,1412.19,1032.96,379.23,Net Banking
+ORD100395,04/12/2025,North,Punjab,Home & Kitchen,Mixer Grinder,Swati Chauhan,Small Business,In-Store,12,2472,1,29367.36,19396.63,9970.73,UPI
+ORD100396,02/06/2025,West,Gujarat,Groceries,Cooking Oil 5L,Vikas Patel,Retail,Online,23,1149,6,24841.38,16526.21,8315.17,Cash
+ORD100397,20/03/2023,South,Telangana,Apparel,Women's Kurti,Ankit Kumar,Corporate,In-Store,38,1846,2,68745.04,51494.69,17250.35,Net Banking
+ORD100398,24/01/2024,South,Telangana,Home & Kitchen,Air Fryer,Shreya Singh,Retail,Distributor,17,12652,29,152709.64,94632.66,58076.98,Cash
+ORD100399,07/01/2024,West,Maharashtra,Furniture,Dining Table,Deepak Sharma,Corporate,Online,10,45971,13,399947.7,257027.75,142919.95,Credit Card
+ORD100400,14/12/2025,South,Tamil Nadu,Groceries,Tea Pack,Ritu Patel,Retail,In-Store,32,121,2,3794.56,2401.08,1393.48,Net Banking
+ORD100401,20/10/2025,North,Punjab,Furniture,Office Chair,Vikas Patel,Corporate,Distributor,45,11023,2,486114.3,303132.11,182982.19,Credit Card
+ORD100402,25/09/2024,Central,Uttar Pradesh,Furniture,Wardrobe,Nitin Saxena,Retail,In-Store,47,24089,8,1041608.36,651430.77,390177.59,Cash
+ORD100403,05/03/2024,East,Bihar,Electronics,Bluetooth Speaker,Aarti Mishra,Small Business,In-Store,9,2293,13,17954.19,10832.72,7121.47,Cash
+ORD100404,20/01/2025,East,West Bengal,Furniture,Office Chair,Shreya Singh,Retail,Distributor,34,8718,23,228237.24,145397.62,82839.62,Cash
+ORD100405,09/03/2022,Central,Chhattisgarh,Furniture,Wardrobe,Nisha Yadav,Small Business,Distributor,45,36055,1,1606250.25,1020823.11,585427.14,Credit Card
+ORD100406,22/05/2025,North,Delhi,Apparel,Men's T-Shirt,Rohit Kumar,Retail,In-Store,29,696,0,20184.0,13152.33,7031.67,Credit Card
+ORD100407,16/12/2022,South,Tamil Nadu,Groceries,Tea Pack,Neha Gupta,Retail,Online,38,157,11,5309.74,3772.25,1537.49,Net Banking
+ORD100408,17/10/2023,Central,Uttar Pradesh,Apparel,Women's Kurti,Manoj Verma,Retail,Distributor,47,"₹2,066.00",30,67971.4,46877.58,21093.82,Credit Card
+ORD100409,08/06/2025,South,Karnataka,Electronics,Wireless Earbuds,Ankit Kumar,Small Business,Distributor,17,2239,23,29308.51,19975.11,9333.4,Cash
+ORD100410,18/12/2022,West,Maharashtra,Electronics,Wireless Earbuds,Deepak Sharma,Small Business,In-Store,30,928,6,26169.6,17711.77,8457.83,Cash
+ORD100411,17/05/2023,Central,Chhattisgarh, GROCERIES ,Tea Pack,Anjali Jain,Retail,Distributor,20,533,22,8314.8,5353.58,2961.22,Cash
+ORD100412,14/10/2022,Central,Chhattisgarh,Apparel,Men's T-Shirt,Arjun Singh,Retail,Online,20,1063,5,20197.0,14843.38,5353.62,UPI
+ORD100413,28/10/2024,Central,Uttar Pradesh,Groceries,Cooking Oil 5L,Pankaj Gupta,Retail,Distributor,38,761,4,27761.28,18047.19,9714.09,UPI
+ORD100414,15/10/2024,North,Punjab,Apparel,Men's T-Shirt,Swati Chauhan,Corporate,In-Store,45,620,25,20925.0,14413.91,6511.09,Net Banking
+ORD100415,04/05/2025,Central,Chhattisgarh,Electronics,Laptop,Vikas Patel,Small Business,Distributor,34,44566,12,1333414.72,831945.55,501469.17,Credit Card
+ORD100416,09/05/2025,West,Maharashtra,Apparel,Jeans,Sneha Jain,Small Business,In-Store,48,2195,17,87448.8,55302.68,32146.12,Cash
+ORD100417,26/09/2022,North,Punjab,Apparel,Jeans,Sneha Jain,Small Business,In-Store,3,2962,24,6753.36,4597.8,2155.56,Net Banking
+ORD100418,05/04/2022,West,Gujarat,Apparel,Women's Kurti,Nitin Saxena,Corporate,In-Store,6,541,12,2856.48,1868.74,987.74,Credit Card
+ORD100419,26/12/2022,Central,Madhya Pradesh,Furniture,Wardrobe,Ankit Kumar,Retail,In-Store,45,19461,28,630536.4,399220.66,231315.74,UPI
+ORD100420,04/12/2024,Central,Chhattisgarh,Apparel,Women's Kurti,Deepak Sharma,Retail,Distributor,25,2442,5,57997.5,39736.89,18260.61,Credit Card
+ORD100421,23/10/2025,South,Telangana,Electronics,Wireless Earbuds,Deepak Sharma,Small Business,In-Store,4,2466,5,9370.8,6130.29,3240.51,Credit Card
+ORD100422,05/08/2025,South,Karnataka,Home & Kitchen,Air Fryer,Sneha Jain,Corporate,Online,26,7041,10,164759.4,108763.94,55995.46,Net Banking
+ORD100423,08/01/2024,East,West Bengal,Home & Kitchen,Mixer Grinder,Rohit Kumar,Corporate,Online,40,3307,21,104501.2,77534.16,26967.04,UPI
+ORD100424,02/04/2022,West,Rajasthan,Home & Kitchen,Air Fryer,Nitin Saxena,Small Business,In-Store,45,8548,17,319267.8,195203.2,124064.6,Credit Card
+ORD100425,09/06/2024,West,Maharashtra,Groceries,Tea Pack,Nisha Yadav,Small Business,Online,37,288,13,9270.72,5953.66,3317.06,Net Banking
+ORD100426,08/11/2022,Central,Chhattisgarh,Furniture,Dining Table,Shreya Singh,Corporate,In-Store,25,36667,0,916675.0,557411.5,359263.5,Credit Card
+ORD100427,16/10/2022,West,Rajasthan,Home & Kitchen,Cookware Set,Deepak Sharma,Retail,Online,36,6173,18,182226.96,111761.63,70465.33,Net Banking
+ORD100428,02/11/2024,Central,Madhya Pradesh,Home & Kitchen,Mixer Grinder,Vivek Kumar,Retail,Distributor,23,3020,1,68765.4,50555.87,18209.53,Cash
+ORD100429,21/11/2023,West,Gujarat,Apparel,Women's Kurti,Kavita Tiwari,Retail,Distributor,42,2867,16,101147.76,62888.41,38259.35,UPI
+ORD100430,20/09/2024,South,Karnataka,Furniture,Dining Table,Swati Chauhan,Corporate,In-Store,12,28281,7,315615.96,191487.5,124128.46,Credit Card
+ORD100431,11/10/2024,North,Delhi,Furniture,Office Chair,Kavita Tiwari,Small Business,Online,37,4158,13,133846.02,92076.19,41769.83,Cash
+ORD100432,17/03/2024,East,Bihar,Furniture,Wardrobe,Vivek Kumar,Small Business,Online,26,36632,4,914334.72,586082.1,328252.62,Cash
+ORD100433,25/10/2023,West,Rajasthan,Home & Kitchen,Air Fryer,Manoj Verma,Small Business,In-Store,2,12192,23,18775.68,11502.4,7273.28,UPI
+ORD100434,25/11/2022,West,Rajasthan,Apparel,Men's T-Shirt,Anjali Jain,Retail,Online,3,1099,23,2538.69,1524.22,1014.47,Credit Card
+ORD100435,03/02/2022, north ,Delhi,Apparel,Men's T-Shirt,Shreya Singh,Small Business,Distributor,28,493,15,11733.4,7729.79,4003.61,Net Banking
+ORD100436,28/09/2023,South,Karnataka,Furniture,Wardrobe,Arjun Singh,Corporate,In-Store,13,32429,8,387850.84,271493.24,116357.6,Cash
+ORD100437,28/10/2023,North,Haryana,Electronics,Smart LED TV 43-inch,Priya Singh,Small Business,In-Store,14,43964,16,517016.64,366856.17,150160.47,Credit Card
+ORD100438,01/11/2022,Central,Madhya Pradesh,Apparel,Women's Kurti,Nitin Saxena,Retail,Online,27,2785,8,69179.4,46463.41,22715.99,UPI
+ORD100439,14/09/2024,North,Delhi,Apparel,Jeans,,Small Business,Distributor,5,1653,5,7851.75,5468.2,2383.55,Credit Card
+ORD100440,17/11/2024,North,Punjab,Groceries,Cooking Oil 5L,Vivek Kumar,Retail,Online,14,904,13,11010.72,7310.64,3700.08,Credit Card
+ORD100441,08/02/2025,North,Punjab,Home & Kitchen,Mixer Grinder,Neha Gupta,Corporate,Online,19,5719,28,78235.92,58492.92,19743.0,Credit Card
+ORD100442,20/05/2024,South,Tamil Nadu,Groceries,Tea Pack,Manoj Verma,Retail,Distributor,2,452,20,723.2,537.21,185.99,Net Banking
+ORD100443,02/08/2022,South,Karnataka,Apparel,Jeans,Rahul Verma,Retail,Distributor,2,2865,4,5500.8,3801.44,1699.36,UPI
+ORD100444,07/12/2023,Central,Madhya Pradesh,Apparel,Jeans,Nisha Yadav,Small Business,In-Store,21,2486,8,48029.52,35523.48,12506.04,Cash
+ORD100445,10/01/2022,West,Maharashtra,Electronics,Laptop,Kavita Tiwari,Corporate,Distributor,13,32743,27,310731.07,194056.84,116674.23,Net Banking
+ORD100446,24/11/2024,West,Rajasthan,Electronics,Smart LED TV 43-inch,Vivek Kumar,Small Business,In-Store,1,24609,9,22394.19,15107.18,7287.01,UPI
+ORD100447,24/12/2024,South,Karnataka,Home & Kitchen,Air Fryer,Deepak Sharma,Small Business,Online,17,10557,3,174084.93,124830.68,49254.25,Credit Card
+ORD100448,20/06/2024,West,Gujarat,Electronics,Wireless Earbuds,Sunita Sharma,Corporate,Online,29,3471,21,79520.61,58613.22,20907.39,UPI
+ORD100449,15/06/2022,East,West Bengal,Apparel,Men's T-Shirt,Shreya Singh,Small Business,In-Store,23,413,16,7979.16,5293.72,2685.44,Credit Card
+ORD100450,21/08/2023,South,Tamil Nadu,Electronics,Bluetooth Speaker,Deepak Sharma,Small Business,In-Store,24,3593,12,75884.16,54448.08,21436.08,Credit Card
+ORD100451,24/11/2024,Central,Chhattisgarh,Furniture,Office Chair,Priya Singh,Corporate,Distributor,36,9575,20,275760.0,197982.54,77777.46,Credit Card
+ORD100452,09/07/2022,East,Bihar,Furniture,Wardrobe,Ankit Kumar,Retail,In-Store,3,42588,5,121375.8,78584.32,42791.48,UPI
+ORD100453,08/10/2025,West,Gujarat,Groceries,Cooking Oil 5L,Rohit Kumar,Corporate,In-Store,13,1467,21,15066.09,9299.54,5766.55,Net Banking
+ORD100454,23/12/2023,South,Telangana,Home & Kitchen,Air Fryer,Sunita Sharma,Small Business,Distributor,41,14175,22,453316.5,335251.22,118065.28,Net Banking
+ORD100455,16/03/2024,West,Maharashtra,Home & Kitchen,Cookware Set,Vikas Patel,Retail,Online,4,7924,7,29477.28,20469.51,9007.77,UPI
+ORD100456,09/10/2025,North,Haryana,Home & Kitchen,Mixer Grinder,Shreya Singh,Corporate,Distributor,43,4610,23,152637.1,106363.12,46273.98,Net Banking
+ORD100457,12/11/2025,West,Rajasthan,Furniture,Office Chair,Pooja Mishra,Retail,Distributor,37,10856,6,377571.68,282016.68,95555.0,Net Banking
+ORD100458,04/03/2024,West,Maharashtra,Furniture,Office Chair,Manoj Verma,Retail,Distributor,29,5366,11,138496.46,93521.25,44975.21,UPI
+ORD100459,04/12/2025,North,Haryana,Electronics,Wireless Earbuds,Arjun Singh,Corporate,In-Store,16,2823,8,41554.56,25312.36,16242.2,Credit Card
+ORD100460,08/03/2022,East,Odisha,Home & Kitchen,Air Fryer,Vikas Patel,Small Business,Distributor,32,8887,10,255945.6,185766.51,70179.09,Net Banking
+ORD100461,01/08/2023,East,West Bengal,Apparel,Women's Kurti,Aarti Mishra,Retail,Distributor,22,782,26,12730.96,8284.15,4446.81,Credit Card
+ORD100462,14/12/2023,Central,Uttar Pradesh,Apparel,Women's Kurti,Rohit Kumar,Corporate,Distributor,22,1591,7,32551.86,22531.84,10020.02,Cash
+ORD100463,06/11/2024,Central,Madhya Pradesh,Groceries,Basmati Rice 10kg,,Small Business,Distributor,12,923,27,8085.48,5838.05,2247.43,Cash
+ORD100464,11/12/2025,West,Rajasthan,Furniture,Wardrobe,Kavita Tiwari,Corporate,In-Store,44,56923,29,1778274.52,1124002.03,654272.49,UPI
+ORD100465,03/11/2025,East,Bihar,Apparel,Women's Kurti,Ritu Patel,Retail,Online,1,1647,16,1383.48,850.69,532.79,UPI
+ORD100466,23/01/2025,West,Maharashtra,Home & Kitchen,Mixer Grinder,Nitin Saxena,Small Business,Online,44,2920,20,102784.0,68980.01,33803.99,Cash
+ORD100467,17/11/2024,West,Maharashtra,Home & Kitchen,Air Fryer,Deepak Sharma,Retail,Online,38,9602,29,259061.96,176242.33,82819.63,UPI
+ORD100468,15/08/2022,East,West Bengal,Furniture,Wardrobe,Vikas Patel,Small Business,Online,15,35085,19,426282.75,259567.75,166715.0,Credit Card
+ORD100469,17/12/2023,Central,Madhya Pradesh,Furniture,Dining Table,Deepak Sharma,Small Business,Online,33,27465,19,734139.45,523725.3,210414.15,Credit Card
+ORD100470,14/05/2023,West,Maharashtra,Furniture,Wardrobe,Neha Gupta,Corporate,Online,24,26903,9,587561.52,420118.05,167443.47,UPI
+ORD100471,08/07/2023,Central,Uttar Pradesh,Furniture,Dining Table,Pooja Mishra,Small Business,Online,43,"₹14,353.00",20,493743.2,340037.45,153705.75,Cash
+ORD100472,16/05/2025,Central,Chhattisgarh,Home & Kitchen,Mixer Grinder,Pankaj Gupta,Small Business,Distributor,23,3539,0,81397.0,52587.12,28809.88,Net Banking
+ORD100473,28/03/2025,North,Punjab,Groceries,Tea Pack,Vivek Kumar,Corporate,Distributor,39,449,27,12783.03,8940.53,3842.5,Credit Card
+ORD100474,12/01/2025,North,Punjab,Electronics,Smart LED TV 43-inch,Shreya Singh,Retail,In-Store,14,37946,28,382495.68,241949.55,140546.13,Credit Card
+ORD100475,25/04/2024,West,Maharashtra,Groceries,Basmati Rice 10kg,Priya Singh,Retail,Distributor,43,1003,18,35365.78,25929.97,9435.81,Net Banking
+ORD100476,26/11/2024,West,Gujarat,Electronics,Laptop,Vivek Kumar,Corporate,Distributor,7,38497,27,196719.67,119134.98,77584.69,Credit Card
+ORD100477,13/06/2023,West,Gujarat,Apparel,Jeans,Neha Gupta,Small Business,Online,42,1546,18,53244.24,38131.12,15113.12,Credit Card
+ORD100478,08/03/2025,West,Maharashtra,Home & Kitchen,Air Fryer,Deepak Sharma,Retail,Distributor,44,3371,14,127558.64,77505.33,50053.31,Cash
+ORD100479,06/12/2025,West,Rajasthan,Groceries,Basmati Rice 10kg,Pankaj Gupta,Retail,Distributor,20,724,17,12018.4,8658.65,3359.75,UPI
+ORD100480,25/01/2024,East,West Bengal,Home & Kitchen,Air Fryer,Megha Gupta,Small Business,Online,46,11071,6,478710.04,292625.72,186084.32,Net Banking
+ORD100481,21/12/2022,Central,Chhattisgarh,Furniture,Dining Table,Arjun Singh,Small Business,In-Store,12,12552,1,149117.76,98497.43,50620.33,Net Banking
+ORD100482,28/12/2024,North,Delhi,Groceries,Tea Pack,Pankaj Gupta,Corporate,Distributor,45,501,25,16908.75,10617.23,6291.52,Credit Card
+ORD100483,01/11/2023,South,Karnataka,Apparel,Men's T-Shirt,Megha Gupta,Corporate,In-Store,22,1123,4,23717.76,16305.9,7411.86,Cash
+ORD100484,21/01/2025, west ,Gujarat,Home & Kitchen,Cookware Set,Ritu Patel,Small Business,Online,5,3692,7,17167.8,10367.48,6800.32,Cash
+ORD100485,18/07/2025,South,Telangana,Apparel,Men's T-Shirt,Kavita Tiwari,Corporate,Online,42,703,6,27754.44,20004.62,7749.82,UPI
+ORD100486,03/02/2024,Central,Chhattisgarh,Home & Kitchen,Cookware Set,Aarti Mishra,Retail,Distributor,23,4875,10,100912.5,70464.45,30448.05,Credit Card
+ORD100487,06/10/2022,North,Punjab,Home & Kitchen,Mixer Grinder,Aarti Mishra,Corporate,Distributor,47,5019,30,165125.1,115578.38,49546.72,UPI
+ORD100488,04/11/2024,East,Bihar,Groceries,Cooking Oil 5L,Anjali Jain,Corporate,Online,4,1223,29,3473.32,2492.19,981.13,UPI
+ORD100489,08/06/2025,West,Maharashtra,Furniture,Office Chair,Rahul Verma,Corporate,Online,50,9638,19,390339.0,243441.58,146897.42,Cash
+ORD100490,03/11/2025,Central,Uttar Pradesh,Groceries,Tea Pack,Deepak Sharma,Small Business,Distributor,3,106,18,260.76,156.83,103.93,UPI
+ORD100491,14/12/2025,North,Haryana,Furniture,Wardrobe,Megha Gupta,Small Business,In-Store,17,14993,7,237039.33,162461.18,74578.15,UPI
+ORD100492,19/11/2023,Central,Chhattisgarh,Home & Kitchen,Air Fryer,Vivek Kumar,Small Business,Distributor,41,14152,0,580232.0,381577.57,198654.43,Net Banking
+ORD100493,01/11/2024,Central,Uttar Pradesh,Home & Kitchen,Mixer Grinder,Deepak Sharma,Retail,In-Store,12,3095,10,33426.0,24801.76,8624.24,UPI
+ORD100494,09/03/2025,West,Rajasthan,Groceries,Basmati Rice 10kg,Sunita Sharma,Small Business,In-Store,44,1181,23,40012.28,28233.0,11779.28,Cash
+ORD100495,02/09/2025,West,Gujarat,Groceries,Cooking Oil 5L,Vikas Patel,Corporate,Online,40,1380,27,40296.0,28585.03,11710.97,Cash
+ORD100496,09/11/2022,South,Telangana,Electronics,Wireless Earbuds,Priya Singh,Small Business,Online,45,4826,30,152019.0,101911.14,50107.86,UPI
+ORD100497,17/05/2023,North,Haryana,Furniture,Office Chair,Rahul Verma,Corporate,Distributor,43,10736,1,457031.52,301130.59,155900.93,Net Banking
+ORD100498,05/05/2024,West,Rajasthan,Apparel,Men's T-Shirt,Sneha Jain,Retail,In-Store,9,980,14,7585.2,4648.68,2936.52,Cash
+ORD100499,10/12/2022,East,Bihar,Home & Kitchen,Air Fryer,Rahul Verma,Small Business,In-Store,41,5054,4,198925.44,121203.78,77721.66,UPI
+ORD100500,12/11/2023,West,Maharashtra,Furniture,Dining Table,Sneha Jain,Corporate,In-Store,22,13745,6,284246.6,184027.09,100219.51,Credit Card
+ORD100501,28/09/2023,East,Bihar,Apparel,Women's Kurti,Amit Sharma,Corporate,Online,22,1870,6,38671.6,25692.2,12979.4,Cash
+ORD100502,06/10/2023,South,Karnataka,Apparel,Women's Kurti,Nitin Saxena,Small Business,Distributor,43,1659,7,66343.41,45874.28,20469.13,Cash
+ORD100503,19/08/2023,East,Bihar,Electronics,Bluetooth Speaker,Pankaj Gupta,Corporate,Online,39,4644,10,163004.4,119396.17,43608.23,Cash
+ORD100504,25/12/2023,South,Tamil Nadu,Electronics,Bluetooth Speaker,Pooja Mishra,Small Business,In-Store,49,2868,14,120857.52,82452.67,38404.85,Credit Card
+ORD100505,05/09/2023,West,Rajasthan,Apparel,Men's T-Shirt,Ritu Patel,Retail,Distributor,11,349,0,3839.0,2860.84,978.16,Credit Card
+ORD100506,19/10/2022,North,Punjab,Apparel,Jeans,Sneha Jain,Retail,Distributor,43,2886,6,116652.12,75180.02,41472.1,UPI
+ORD100507,09-Sep-2024,West,Gujarat,Furniture,Office Chair,Shreya Singh,Corporate,Distributor,11,11069,12,107147.92,74218.78,32929.14,Cash
+ORD100508,19/11/2025,Central,Uttar Pradesh,Home & Kitchen,Mixer Grinder,Deepak Sharma,Corporate,Distributor,11,2920,21,25374.8,15287.82,10086.98,UPI
+ORD100509,18/12/2022,West,Gujarat,Groceries,Cooking Oil 5L,Ankit Kumar,Retail,Distributor,31,996,28,22230.72,15126.25,7104.47,Credit Card
+ORD100510,12/05/2022,Central,Uttar Pradesh,Groceries,Cooking Oil 5L,Deepak Sharma,Retail,In-Store,12,626,17,6234.96,4444.65,1790.31,UPI
+ORD100511,27/12/2023,South,Karnataka,Apparel,Women's Kurti,Sandeep Yadav,Corporate,In-Store,17,2684,11,40608.92,27748.97,12859.95,UPI
+ORD100512,08/12/2024,South,Karnataka,Apparel,Men's T-Shirt,Rahul Verma,Small Business,In-Store,9,938,20,6753.6,4663.24,2090.36,Net Banking
+ORD100513,20/01/2022,Central,Chhattisgarh,Home & Kitchen,Cookware Set,Vivek Kumar,Corporate,In-Store,45,7179,13,281057.85,169091.68,111966.17,Cash
+ORD100514,01/12/2023,Central,Chhattisgarh,Electronics,Laptop,Sneha Jain,Corporate,Online,38,40049,18,1247926.84,781587.9,466338.94,UPI
+ORD100515,09/10/2025,East,Odisha,Furniture,Office Chair,Vivek Kumar,Corporate,Online,21,7589,18,130682.58,90257.61,40424.97,Credit Card
+ORD100516,15/10/2024,North,Delhi,Home & Kitchen,Mixer Grinder,Aarti Mishra,Small Business,Distributor,20,2174,24,33044.8,21834.94,11209.86,Credit Card
+ORD100072,23/09/2025,East,West Bengal,Electronics,Bluetooth Speaker,Sunita Sharma,Corporate,Distributor,30,3450,17,85905.0,52189.29,33715.71,UPI
+ORD100518,16/11/2023,West,Maharashtra,Furniture,Wardrobe,Aarti Mishra,Small Business,In-Store,30,48700,11,1300290.0,899473.53,400816.47,Cash
+ORD100519,16/09/2025,East,Odisha,Furniture,Dining Table,,Retail,Distributor,16,19182,3,297704.64,211924.21,85780.43,Cash
+ORD100520,19/07/2024,North,Punjab,Groceries,Basmati Rice 10kg,Ritu Patel,Small Business,Distributor,6,1776,26,7885.44,5354.01,2531.43,UPI
+ORD100521,26/12/2024,North,Haryana,Furniture,Office Chair,Rohit Kumar,Small Business,In-Store,13,8030,30,73073.0,48729.42,24343.58,Net Banking
+ORD100522,14/11/2023,North,Haryana,Furniture,Wardrobe,Deepak Sharma,Retail,Online,28,35367,24,752609.76,550046.09,202563.67,Credit Card
+ORD100523,10/05/2024,North,Haryana,Furniture,Office Chair,Sandeep Yadav,Corporate,Distributor,3,9128,26,20264.16,14067.89,6196.27,Cash
+ORD100524,17/04/2022,West,Gujarat,Furniture,Dining Table,Deepak Sharma,Retail,In-Store,29,16187,18,384926.86,268874.96,116051.9,Net Banking
+ORD100525,14/11/2022,North,Haryana,Furniture,Office Chair,Pooja Mishra,Corporate,Online,15,11092,25,124785.0,86903.19,37881.81,Net Banking
+ORD100526,14/02/2024,North,Haryana,Electronics,Laptop,Deepak Sharma,Corporate,Online,8,35870,24,218089.6,133066.56,85023.04,UPI
+ORD100527,02/02/2024,West,Gujarat,Furniture,Office Chair,Sunita Sharma,Retail,Online,19,9225,6,164758.5,117061.73,47696.77,Net Banking
+ORD100528,06/11/2024,West,Gujarat,Home & Kitchen,Cookware Set,Nitin Saxena,Retail,Online,45,2347,17,87660.45,54703.36,32957.09,Cash
+ORD100529,21/11/2025,North,Delhi,Furniture,Dining Table,Rohit Kumar,Corporate,Distributor,27,14841,4,384678.72,240614.31,144064.41,UPI
+ORD100530,18/10/2024,East,Odisha,Electronics,Laptop,Sunita Sharma,Retail,Online,43,45238,23,1497830.18,1055300.29,442529.89,Credit Card
+ORD100531,21/11/2025,West,Maharashtra,Groceries,Cooking Oil 5L,Arjun Singh,Corporate,Distributor,34,1448,18,40370.24,26956.68,13413.56,Net Banking
+ORD105238,18/04/2023,East,Odisha,Furniture,Wardrobe,Sunita Sharma,Retail,Distributor,47,29557,3,1347503.63,845888.02,501615.61,Credit Card
+ORD100533,10/05/2023,Central,Chhattisgarh,Groceries,Tea Pack,Swati Chauhan,Corporate,In-Store,47,516,30,16976.4,11768.43,5207.97,Credit Card
+ORD100534,01/10/2025,West,Gujarat,Groceries,Tea Pack,Sunita Sharma,Small Business,In-Store,28,443,20,9923.2,7208.34,2714.86,Cash
+ORD100535,14/11/2023,South,Tamil Nadu,Furniture,Wardrobe,Sneha Jain,Retail,Online,13,40679,24,401908.52,282102.65,119805.87,Net Banking
+ORD100536,10/06/2024,South,Telangana,Furniture,Dining Table,Pankaj Gupta,Retail,Online,13,10783,12,123357.52,83038.73,40318.79,Credit Card
+ORD100537,19/08/2024,Central,Chhattisgarh,Groceries,Basmati Rice 10kg,Megha Gupta,Corporate,Distributor,2,1526,26,2258.48,1445.83,812.65,Cash
+ORD100538,06/10/2022,South,Karnataka,Apparel,Women's Kurti,Sunita Sharma,Retail,Distributor,2,2453,19,3973.86,2955.68,1018.18,Credit Card
+ORD100539,14/09/2023,West,Gujarat,Home & Kitchen,Air Fryer,Rohit Kumar,Small Business,In-Store,23,5243,17,100088.87,73199.29,26889.58,Net Banking
+ORD100540,02/10/2023,Central,Uttar Pradesh,Electronics,Laptop,Priya Singh,Corporate,Distributor,41,36323,23,1146717.11,815941.38,330775.73,Credit Card
+ORD100541,22/03/2023,South,Telangana,Electronics,Bluetooth Speaker,Kavita Tiwari,Corporate,In-Store,39,2738,9,97171.62,62822.3,34349.32,Credit Card
+ORD100542,23/01/2024,North,Punjab,Groceries,Tea Pack,Rahul Verma,Small Business,Online,21,545,28,8240.4,5239.26,3001.14,Credit Card
+ORD101317,24/02/2023,North,Punjab,Home & Kitchen,Air Fryer,Vikas Patel,Retail,Online,35,8417,29,209162.45,146037.69,63124.76,Credit Card
+ORD100544,22/05/2023,West,Rajasthan,Electronics,Smart LED TV 43-inch,Arjun Singh,Small Business,Online,9,44869,28,290751.12,189633.1,101118.02,Net Banking
+ORD100545,15/02/2024,Central,Madhya Pradesh,Furniture,Office Chair,Megha Gupta,Corporate,Distributor,27,7503,27,147884.13,106072.96,41811.17,UPI
+ORD100546,26/12/2023,West,Gujarat,Groceries,Basmati Rice 10kg,Ritu Patel,Retail,Distributor,44,1171,7,47917.32,31304.8,16612.52,UPI
+ORD100547,20/05/2022,East,Bihar,Groceries,Basmati Rice 10kg,Vivek Kumar,Small Business,Online,15,1212,20,14544.0,10443.5,4100.5,Net Banking
+ORD100548,23/12/2025,South,Karnataka,Furniture,Dining Table,Neha Gupta,Small Business,In-Store,26,35665,23,714013.3,525904.7,188108.6,Credit Card
+ORD100549,23/03/2025,East,Odisha,Apparel,Women's Kurti,Amit Sharma,Small Business,Online,17,966,27,11988.06,8572.51,3415.55,UPI
+ORD100550,27/12/2025,South,Telangana,Furniture,Wardrobe,Aarti Mishra,Retail,In-Store,11,53924,0,593164.0,405000.18,188163.82,Net Banking
+ORD100551,16/09/2025,Central,Uttar Pradesh,Apparel,Jeans,Ankit Kumar,Small Business,Online,15,921,22,10775.7,6742.11,4033.59,Cash
+ORD100552,04/02/2025,Central,Madhya Pradesh,Home & Kitchen,Cookware Set,Megha Gupta,Corporate,In-Store,19,6804,6,121519.44,76823.5,44695.94,Cash
+ORD100553,11-2022,West,Gujarat,Home & Kitchen,Cookware Set,Vivek Kumar,Small Business,In-Store,16,4014,24,48810.24,35535.08,13275.16,Cash
+ORD100554,14/08/2023,West,Gujarat,Electronics,Laptop,Pooja Mishra,Small Business,Distributor,10,43377,23,334002.9,242899.93,91102.97,Net Banking
+ORD100555,25/09/2025,North,Punjab,Apparel,Women's Kurti,Deepak Sharma,Small Business,In-Store,27,2231,27,43973.01,29958.34,14014.67,Net Banking
+ORD100556,15/09/2025,Central,Chhattisgarh,Home & Kitchen,Cookware Set,Nisha Yadav,Corporate,Online,4,1826,11,6500.56,4511.69,1988.87,UPI
+ORD100557,23/09/2024,West,Maharashtra,Furniture,Wardrobe,Deepak Sharma,Small Business,In-Store,26,27889,15,616346.9,375396.37,240950.53,Credit Card
+ORD100558,24/07/2025,Central,Chhattisgarh,Home & Kitchen,Air Fryer,Pooja Mishra,Small Business,Online,26,10392,28,194538.24,126908.84,67629.4,Cash
+ORD100559,18/12/2025,West,Maharashtra,Electronics,Smart LED TV 43-inch,Aarti Mishra,Small Business,In-Store,35,47814,13,1455936.3,1067690.78,388245.52,Net Banking
+ORD100560,24/10/2023,Central,Madhya Pradesh,Furniture,Wardrobe,Nisha Yadav,Retail,Distributor,32,25492,3,791271.68,534970.61,256301.07,UPI
+ORD100561,24/09/2022,North,Delhi,Groceries,Cooking Oil 5L,Deepak Sharma,Retail,In-Store,8,651,3,5051.76,3441.88,1609.88,UPI
+ORD100562,18/10/2023,North,Haryana,Electronics,Wireless Earbuds,Arjun Singh,Retail,Online,24,2213,5,50456.4,33566.79,16889.61,Net Banking
+ORD100563,08/08/2024,Central,Chhattisgarh,Home & Kitchen,Air Fryer,Anjali Jain,Retail,Online,9,6721,16,50810.76,38055.46,12755.3,Cash
+ORD100564,20/04/2025,West,Rajasthan,Home & Kitchen,Cookware Set,Deepak Sharma,Small Business,In-Store,11,2668,15,24945.8,17550.81,7394.99,Credit Card
+ORD100565,12/11/2022,South,Telangana,Furniture,Wardrobe,Manoj Verma,Retail,In-Store,31,17489,18,444570.38,311292.28,133278.1,UPI
+ORD100566,13/04/2024,West,Gujarat,Electronics,Laptop,Sandeep Yadav,Small Business,In-Store,16,32539,29,369643.04,222675.28,146967.76,Cash
+ORD100567,19/09/2022,Central,Chhattisgarh,Electronics,Wireless Earbuds,Amit Sharma,Retail,Online,8,2962,12,20852.48,13315.79,7536.69,Cash
+ORD100568,02/09/2022,West,Maharashtra,Home & Kitchen,Air Fryer,Pooja Mishra,Retail,Distributor,2,5807,5,11033.3,7997.72,3035.58,UPI
+ORD100569,26/11/2024, west ,Rajasthan,Furniture,Wardrobe,Aarti Mishra,Small Business,Online,45,54486,27,1789865.1,1328870.45,460994.65,UPI
+ORD100570,24/09/2023,Central,Chhattisgarh,Furniture,Wardrobe,Pooja Mishra,Small Business,Online,14,40879,0,572306.0,348067.73,224238.27,Net Banking
+ORD100571,06/10/2024,South,Tamil Nadu,Furniture,Office Chair,Pankaj Gupta,Retail,Distributor,49,4950,28,174636.0,122623.03,52012.97,Cash
+ORD100572,01/04/2025,North,Punjab,Groceries,Basmati Rice 10kg,Nitin Saxena,Retail,Online,37,1542,30,39937.8,26778.77,13159.03,Credit Card
+ORD100573,11/07/2022,Central,Madhya Pradesh,Apparel,Women's Kurti,Swati Chauhan,Corporate,In-Store,7,2049,3,13912.71,9004.28,4908.43,UPI
+ORD100574,22/06/2024,North,Delhi,Home & Kitchen,Air Fryer,Amit Sharma,Corporate,In-Store,48,13170,21,499406.4,320861.95,178544.45,Net Banking
+ORD100575,22/11/2023,East,Odisha,Apparel,Men's T-Shirt,Pooja Mishra,Small Business,Online,2,395,10,711.0,522.47,188.53,UPI
+ORD100576,04/03/2023,East,West Bengal,Furniture,Office Chair,Kavita Tiwari,Retail,In-Store,29,5654,27,119695.18,76714.25,42980.93,Net Banking
+ORD100577,14/03/2023,North,Delhi,Furniture,Office Chair,Neha Gupta,Retail,In-Store,11,8390,27,67371.7,50307.52,17064.18,Credit Card
+ORD100578,10/09/2022,South,Karnataka,Electronics,Smart LED TV 43-inch,Aarti Mishra,Retail,In-Store,1,27280,21,21551.2,14097.36,7453.84,Cash
+ORD100579,09/09/2022,Central,Uttar Pradesh,Furniture,Office Chair,Sunita Sharma,Small Business,In-Store,41,11497,8,433666.84,307874.31,125792.53,Net Banking
+ORD100580,17/02/2023,North,Delhi,Furniture,Wardrobe,Manoj Verma,Retail,In-Store,16,44115,21,557613.6,358664.33,198949.27,Credit Card
+ORD100581,18/05/2023,North,Punjab,Furniture,Wardrobe,Rahul Verma,Small Business,In-Store,34,47922,0,1629348.0,980759.67,648588.33,UPI
+ORD100582,01/08/2022,North,Haryana,Electronics,Wireless Earbuds,Priya Singh,Corporate,In-Store,19,3471,15,56056.65,36775.35,19281.3,Net Banking
+ORD100583,15/09/2023,West,Gujarat,Electronics,Smart LED TV 43-inch,Manoj Verma,Corporate,In-Store,39,27922,2,1067178.84,776188.17,290990.67,Credit Card
+ORD100584,15/01/2024,West,Maharashtra,Electronics,Wireless Earbuds,Megha Gupta,Corporate,Online,12,2974,10,32119.2,23265.31,8853.89,Cash
+ORD100585,24/01/2025,West,Maharashtra,Electronics,Smart LED TV 43-inch,Sunita Sharma,Corporate,In-Store,43,48767,23,1614675.37,1006634.39,608040.98,Credit Card
+ORD100586,14/11/2024,West,Maharashtra,Furniture,Wardrobe,Nitin Saxena,Retail,Distributor,18,59496,6,1006672.32,634814.68,371857.64,Net Banking
+ORD100587,18/12/2023,South,Tamil Nadu,Furniture,Dining Table,Pankaj Gupta,Small Business,Distributor,9,22239,20,160120.8,117271.06,42849.74,Cash
+ORD100588,16/10/2024,East,Odisha,Groceries,Basmati Rice 10kg,Priya Singh,Retail,Online,8,1638,30,9172.8,5649.07,3523.73,Credit Card
+ORD100589,17/02/2023,North,Haryana,Home & Kitchen,Mixer Grinder,Shreya Singh,Small Business,Distributor,40,3477,15,118218.0,77074.97,41143.03,Net Banking
+ORD100590,20/05/2024,South,Telangana,Furniture,Dining Table,Rahul Verma,Retail,In-Store,47,21075,20,792420.0,583177.71,209242.29,Credit Card
+ORD100591,20/10/2022,West,Maharashtra,Groceries,Tea Pack,Megha Gupta,Small Business,Distributor,44,595,30,18326.0,12257.24,6068.76,Net Banking
+ORD100592,15/11/2025,South,Karnataka,Apparel,Men's T-Shirt,Nisha Yadav,Retail,Distributor,3,719,10,1941.3,1397.45,543.85,UPI
+ORD100593,27/11/2025,East,Bihar,Groceries,Basmati Rice 10kg,Ankit Kumar,Small Business,In-Store,38,1548,29,41765.04,28324.8,13440.24,Net Banking
+ORD100594,11/05/2025,West,Rajasthan,Furniture,Wardrobe,Ankit Kumar,Small Business,Distributor,7,19484,4,130932.48,91090.04,39842.44,UPI
+ORD100595,24/08/2023,South,Tamil Nadu,Groceries,Tea Pack,Sneha Jain,Small Business,In-Store,16,274,23,3375.68,2410.49,965.19,UPI
+ORD100596,01/12/2022,West,Maharashtra,Apparel,Women's Kurti,Pankaj Gupta,Corporate,Distributor,45,1868,20,67248.0,48314.82,18933.18,Cash
+ORD100597,09/11/2023,West,Maharashtra,Home & Kitchen,Air Fryer,Megha Gupta,Retail,Online,10,10393,20,83144.0,53757.06,29386.94,UPI
+ORD100598,06/11/2023,North,Haryana,Groceries,Tea Pack,Amit Sharma,Small Business,In-Store,16,415,18,5444.8,3273.44,2171.36,Net Banking
+ORD100599,16/08/2025,North,Haryana,Electronics,Wireless Earbuds,Amit Sharma,Small Business,Online,40,4366,9,158922.4,102671.59,56250.81,Credit Card
+ORD100600,02/11/2024,East,Odisha,Furniture,Wardrobe,Aarti Mishra,Corporate,In-Store,16,34722,13,483330.24,361841.92,121488.32,Credit Card
+ORD100601,11/04/2023,South,Telangana,Furniture,Dining Table,Pooja Mishra,Corporate,In-Store,45,49754,17,1858311.9,1301156.96,557154.94,Net Banking
+ORD100602,24/08/2025,Central,Madhya Pradesh,Furniture,Dining Table,Nisha Yadav,Corporate,Online,10,32074,9,291873.4,198203.61,93669.79,Cash
+ORD100603,19/04/2024,West,Rajasthan,Home & Kitchen,Mixer Grinder,Sneha Jain,Corporate,In-Store,25,4269,22,83245.5,56768.24,26477.26,Cash
+ORD100604,05/06/2024,West,Gujarat,Apparel,Jeans,Aarti Mishra,Small Business,Distributor,47,1380,26,47996.4,30325.42,17670.98,UPI
+ORD100605,07/11/2024,West,Maharashtra,Groceries,Basmati Rice 10kg,Vikas Patel,Small Business,Online,45,944,30,29736.0,21034.96,8701.04,UPI
+ORD100606,23/04/2025,East,West Bengal,Home & Kitchen,Mixer Grinder,Manoj Verma,Small Business,Online,40,4137,10,148932.0,100808.0,48124.0,Credit Card
+ORD100607,25/05/2024,Central,Uttar Pradesh,Electronics,Smart LED TV 43-inch,Vikas Patel,Small Business,In-Store,25,39229,1,970917.75,677634.67,293283.08,Cash
+ORD100608,15/10/2024,Central,Madhya Pradesh,Apparel,Women's Kurti,Amit Sharma,Corporate,In-Store,32,1073,18,28155.52,20907.5,7248.02,Net Banking
+ORD100609,16/11/2025,North,Punjab,Electronics,Bluetooth Speaker,Pooja Mishra,Corporate,Online,25,1671,13,36344.25,22092.24,14252.01,UPI
+ORD100610,10/08/2024,North,Punjab,Groceries,Basmati Rice 10kg,Sandeep Yadav,Retail,In-Store,17,855,30,10174.5,7513.25,2661.25,Credit Card
+ORD100611,11/11/2023,West,Rajasthan,Groceries,Cooking Oil 5L,Sneha Jain,Small Business,Online,36,1396,25,37692.0,27981.76,9710.24,Net Banking
+ORD100612,08/12/2022,East,West Bengal,Electronics,Bluetooth Speaker,Swati Chauhan,Retail,In-Store,43,1723,15,62975.65,46212.84,16762.81,Net Banking
+ORD100613,07/12/2024,West,Gujarat,Home & Kitchen,Cookware Set,Nisha Yadav,Small Business,Online,14,6077,15,"₹72,316.30",54037.61,18278.69,UPI
+ORD100614,17/11/2023,East,Bihar,Apparel,Women's Kurti,Sandeep Yadav,Small Business,Distributor,8,1735,13,12075.6,8001.63,4073.97,Cash
+ORD100615,04/08/2024,East,Odisha,Electronics,Laptop,Anjali Jain,Small Business,Distributor,32,31580,10,909504.0,601474.63,308029.37,Credit Card
+ORD100616,21/12/2024,South,Karnataka, ELECTRONICS ,Smart LED TV 43-inch,Vikas Patel,Corporate,Online,22,46777,28,740947.68,475655.38,265292.3,UPI
+ORD100617,07/10/2022,North,Delhi,Home & Kitchen,Air Fryer,Vikas Patel,Retail,Online,27,10575,23,219854.25,164800.71,55053.54,UPI
+ORD100618,23/02/2022,North,Punjab,Apparel,Jeans,Arjun Singh,Retail,Distributor,39,3638,23,109249.14,73434.26,35814.88,Cash
+ORD100619,03/03/2022,South,Telangana,Groceries,Cooking Oil 5L,Amit Sharma,Retail,Online,26,1209,5,29862.3,20304.24,9558.06,UPI
+ORD100620,11/10/2022,Central,Chhattisgarh,Electronics,Smart LED TV 43-inch,Sandeep Yadav,Small Business,Distributor,28,40401,27,825796.44,497404.7,328391.74,Credit Card
+ORD100621,11/04/2025,North,Punjab,Apparel,Women's Kurti,Sneha Jain,Small Business,Distributor,33,2790,22,71814.6,51687.88,20126.72,Net Banking
+ORD100622,28/08/2023,North,Delhi,Furniture,Office Chair,Priya Singh,Retail,In-Store,18,6252,30,78775.2,50844.55,27930.65,Cash
+ORD100623,04/09/2025,West,Maharashtra,Home & Kitchen,Mixer Grinder,Arjun Singh,Small Business,Distributor,15,"₹2,087.00",4,30052.8,20785.24,9267.56,Net Banking
+ORD100624,16/03/2024,North,Delhi,Electronics,Bluetooth Speaker,Vivek Kumar,Retail,Online,39,5515,10,193576.5,124067.83,69508.67,Credit Card
+ORD100625,10/10/2023,Central,Madhya Pradesh,Electronics,Wireless Earbuds,Nitin Saxena,Small Business,Distributor,12,3053,5,34804.2,23497.85,11306.35,Net Banking
+ORD100626,10/02/2023,North,Delhi,Home & Kitchen,Mixer Grinder,Swati Chauhan,Retail,Online,7,1809,29,8990.73,5875.74,3114.99,Credit Card
+ORD100627,22/05/2024,West,Rajasthan,Apparel,Women's Kurti,Anjali Jain,Corporate,Distributor,48,2814,23,104005.44,72114.65,31890.79,UPI
+ORD100628,18/12/2022,North,Delhi,Groceries,Cooking Oil 5L,Neha Gupta,Retail,Online,27,1458,8,36216.72,25082.21,11134.51,UPI
+ORD100629,06/02/2023,East,West Bengal,Electronics,Laptop,Ankit Kumar,Retail,Online,5,38766,4,186076.8,125960.24,60116.56,Net Banking
+ORD100630,28/01/2025,West,Maharashtra,Electronics,Bluetooth Speaker,Arjun Singh,Small Business,In-Store,20,5227,12,91995.2,60592.36,31402.84,UPI
+ORD100631,03/06/2022,North,Punjab,Home & Kitchen,Mixer Grinder,Aarti Mishra,Corporate,In-Store,24,5438,17,108324.96,70151.22,38173.74,UPI
+ORD100632,05/04/2023,South,Telangana,Apparel,Jeans,Manoj Verma,Corporate,In-Store,21,4320,17,75297.6,52048.38,23249.22,Net Banking
+ORD100633,23/04/2023,East,Odisha,Furniture,Office Chair,Rohit Kumar,Retail,Distributor,29,4746,22,107354.52,78241.11,29113.41,Credit Card
+ORD100634,27/06/2023,Central,Chhattisgarh,Electronics,Wireless Earbuds,Kavita Tiwari,Corporate,Distributor,9,2470,2,21785.4,13241.47,8543.93,Credit Card
+ORD100635,23/12/2024,South,Karnataka,Furniture,Dining Table,Ankit Kumar,Corporate,In-Store,33,30234,2,977767.56,649434.14,328333.42,Net Banking
+ORD100636,27/09/2025,East,Odisha,Home & Kitchen,Cookware Set,Arjun Singh,Small Business,Distributor,43,7850,18,276791.0,195623.56,81167.44,Net Banking
+ORD100637,23/07/2022,Central,Chhattisgarh,Home & Kitchen,Mixer Grinder,Kavita Tiwari,Small Business,Online,21,4870,12,89997.6,60687.59,29310.01,UPI
+ORD100638,22/03/2025,West,Maharashtra,Electronics,Smart LED TV 43-inch,Neha Gupta,Small Business,Online,30,25100,5,715350.0,480422.68,234927.32,UPI
+ORD100639,02/11/2023,East,Odisha,Groceries,Tea Pack,Ritu Patel,Retail,In-Store,9,402,30,2532.6,1709.9,822.7,Cash
+ORD100640,13/04/2023, north ,Haryana,Apparel,Jeans,Sandeep Yadav,Retail,In-Store,13,1400,2,17836.0,11531.88,6304.12,Net Banking
+ORD100641,03/03/2025,North,Delhi,Electronics,Smart LED TV 43-inch,Amit Sharma,Small Business,In-Store,12,40974,0,491688.0,316308.11,175379.89,Credit Card
+ORD100642,14/12/2025,North,Punjab,Groceries,Basmati Rice 10kg,Nitin Saxena,Retail,Distributor,42,1036,8,40031.04,24783.09,15247.95,Net Banking
+ORD100643,08/05/2025,North,Haryana,Apparel,Men's T-Shirt,,Small Business,Online,42,581,9,22205.82,14433.1,7772.72,Cash
+ORD100644,11/11/2024,East,Bihar,Home & Kitchen,Mixer Grinder,Ritu Patel,Corporate,Online,29,3830,5,105516.5,66829.01,38687.49,Credit Card
+ORD100645,10/05/2022,Central,Chhattisgarh,Furniture,Wardrobe,Sneha Jain,Small Business,Distributor,42,25135,25,791752.5,523600.37,268152.13,Net Banking
+ORD100646,26/07/2023,East,Bihar,Electronics,Bluetooth Speaker,Kavita Tiwari,Retail,Online,7,4218,12,25982.88,18177.1,7805.78,Credit Card
+ORD100647,22/08/2022,North,Haryana,Furniture,Wardrobe,Ankit Kumar,Small Business,Online,49,19071,20,747583.2,528380.87,219202.33,Net Banking
+ORD100648,08/04/2025,West,Gujarat,Furniture,Wardrobe,Megha Gupta,Corporate,In-Store,6,57094,0,342564.0,214034.15,128529.85,Net Banking
+ORD100649,09/01/2025,North,Haryana,Furniture,Dining Table,Kavita Tiwari,Small Business,Distributor,27,10612,14,246410.64,153796.36,92614.28,Credit Card
+ORD100650,21/04/2023,Central,Madhya Pradesh,Electronics,Bluetooth Speaker,Rahul Verma,Small Business,Distributor,47,4956,23,179357.64,125355.76,54001.88,Cash
+ORD100651,23/01/2024,Central,Uttar Pradesh,Home & Kitchen,Air Fryer,Pooja Mishra,Retail,Distributor,20,8646,6,"₹162,544.80",99271.07,63273.73,Cash
+ORD100652,05/10/2023,West,Gujarat,Apparel,Women's Kurti,Aarti Mishra,Corporate,Distributor,13,2182,10,25529.4,18713.93,6815.47,Cash
+ORD100653,28/05/2022,North,Delhi,Home & Kitchen,Mixer Grinder,Sneha Jain,Small Business,Online,15,3252,7,45365.4,33962.96,11402.44,Cash
+ORD100654,06/03/2022,West,Gujarat,Apparel,Jeans,Vivek Kumar,Small Business,Online,3,4372,17,10886.28,7944.61,2941.67,UPI
+ORD100655,25/03/2023,Central,Chhattisgarh,Home & Kitchen,Air Fryer,Arjun Singh,Small Business,In-Store,18,5648,17,84381.12,54566.96,29814.16,Net Banking
+ORD100656,12/02/2024,Central,Madhya Pradesh,Furniture,Dining Table,Arjun Singh,Retail,Online,16,37969,26,449552.96,283959.43,165593.53,Credit Card
+ORD100657,16/05/2024,North,Punjab,Furniture,Office Chair,Nitin Saxena,Corporate,In-Store,2,8638,5,16412.2,10973.71,5438.49,Net Banking
+ORD100658,17/06/2023,North,Delhi,Groceries,Basmati Rice 10kg,Arjun Singh,Small Business,In-Store,26,1147,9,27138.02,19028.2,8109.82,Credit Card
+ORD100659,27/11/2025,North,Haryana,Furniture,Office Chair,Pankaj Gupta,Retail,Online,49,4440,6,204506.4,133495.07,71011.33,Net Banking
+ORD100660,06/11/2025,North,Delhi,Apparel,Women's Kurti,Pooja Mishra,Small Business,In-Store,45,1493,24,51060.6,30784.77,20275.83,Credit Card
+ORD100661,28/12/2025,Central,Madhya Pradesh,Groceries,Basmati Rice 10kg,Deepak Sharma,Small Business,In-Store,27,1452,2,38419.92,25021.23,13398.69,Cash
+ORD100662,24/12/2022,East,Bihar,Home & Kitchen,Air Fryer,Pankaj Gupta,Corporate,In-Store,6,12686,6,71549.04,44943.83,26605.21,Net Banking
+ORD100663,18/02/2024,Central,Madhya Pradesh,Furniture,Wardrobe,Ankit Kumar,Corporate,In-Store,4,47279,18,155075.12,108228.55,46846.57,Credit Card
+ORD100664,20/09/2022,North,Punjab,Furniture,Dining Table,Pooja Mishra,Corporate,In-Store,8,21338,25,128028.0,87490.21,40537.79,UPI
+ORD100665,11-2024,West,Gujarat,Groceries,Cooking Oil 5L,Vivek Kumar,Corporate,Distributor,12,1227,19,11926.44,8178.46,3747.98,Credit Card
+ORD100666,02/12/2023,West,Gujarat,Groceries,Basmati Rice 10kg,Ritu Patel,Small Business,In-Store,19,819,4,13502.78,10174.53,4764.03,Net Banking
+ORD100667,26/07/2024,East,Odisha,Electronics,Bluetooth Speaker,Arjun Singh,Retail,Distributor,37,3403,5,119615.45,74364.93,45250.52,Cash
+ORD100668,19/02/2023,Central,Chhattisgarh,Furniture,Dining Table,Arjun Singh,Corporate,Distributor,2,34912,10,62841.6,45159.14,17682.46,Net Banking
+ORD100669,09/12/2025,Central,Chhattisgarh,Furniture,Office Chair,Arjun Singh,Small Business,Online,6,11194,28,48358.08,32116.92,16241.16,UPI
+ORD100670,04/07/2024,South,Karnataka,Apparel,Men's T-Shirt,Vivek Kumar,Corporate,Online,11,531,10,5256.9,3836.78,1420.12,Cash
+ORD100671,06/05/2024,North,Delhi,Furniture,Wardrobe,Nitin Saxena,Small Business,In-Store,50,31102,7,1446243.0,972833.58,473409.42,Cash
+ORD100672,04/09/2025,South,Karnataka,Furniture,Wardrobe,Anjali Jain,Small Business,Online,22,32396,11,634313.68,417999.29,216314.39,Credit Card
+ORD100673,21/02/2025,Central,Uttar Pradesh,Groceries,Tea Pack,Kavita Tiwari,Corporate,In-Store,24,516,23,9535.68,5822.68,3713.0,Net Banking
+ORD100674,20/02/2023,South,Karnataka,Home & Kitchen,Air Fryer,Priya Singh,Corporate,Online,10,6140,25,46050.0,28354.79,17695.21,Cash
+ORD100675,21/08/2024,West,Maharashtra,Apparel,Women's Kurti,Rohit Kumar,Corporate,In-Store,3,1299,22,3039.66,2272.7,766.96,Credit Card
+ORD100676,02/11/2024,South,Tamil Nadu,Home & Kitchen,Mixer Grinder,,Corporate,In-Store,17,4565,25,58203.75,36823.96,21379.79,Net Banking
+ORD100677,06/11/2023,Central,Madhya Pradesh,Furniture,Dining Table,Nisha Yadav,Retail,Distributor,50,11624,17,482396.0,360720.83,121675.17,UPI
+ORD100678,20/04/2025,East,West Bengal,Groceries,Cooking Oil 5L,Nitin Saxena,Retail,In-Store,34,1263,4,41224.32,30393.05,10831.27,Credit Card
+ORD100679,14/12/2025,Central,Madhya Pradesh,Furniture,Dining Table,Rahul Verma,Small Business,Distributor,29,27720,2,787802.4,584892.69,202909.71,Cash
+ORD100680,09/01/2025,West,Gujarat,Electronics,Smart LED TV 43-inch,Megha Gupta,Corporate,Distributor,20,39248,25,588720.0,441045.19,147674.81,Credit Card
+ORD100681,26/10/2024,North,Delhi,Home & Kitchen,Air Fryer,Pooja Mishra,Retail,In-Store,25,8300,17,172225.0,104984.48,67240.52,UPI
+ORD100682,03/07/2025,North,Punjab,Home & Kitchen,Air Fryer,Priya Singh,Retail,Distributor,25,14039,27,256211.75,185390.01,70821.74,Credit Card
+ORD100683,18/02/2022,South,Tamil Nadu,Groceries,Cooking Oil 5L,Sandeep Yadav,Corporate,Distributor,34,830,2,27655.6,17555.4,10100.2,Net Banking
+ORD100684,22/02/2024,Central,Madhya Pradesh,Furniture,Wardrobe,Pooja Mishra,Corporate,In-Store,6,42716,7,238355.28,169103.44,69251.84,Net Banking
+ORD100685,19/04/2023,East,Odisha,Furniture,Office Chair,Pankaj Gupta,Corporate,Online,34,9094,3,299920.12,206504.14,93415.98,Cash
+ORD100686,18/11/2023,West,Gujarat, FURNITURE ,Office Chair,Manoj Verma,Corporate,Distributor,28,4226,13,102945.36,75913.37,27031.99,Credit Card
+ORD100687,08/12/2025,West,Rajasthan,Apparel,Men's T-Shirt,Megha Gupta,Retail,In-Store,37,960,12,31257.6,21816.9,9440.7,UPI
+ORD100688,19/11/2022,North,Haryana,Home & Kitchen,Air Fryer,Nisha Yadav,Corporate,Online,22,10360,19,184615.2,117397.28,67217.92,Cash
+ORD100689,12/12/2025,East,West Bengal,Electronics,Bluetooth Speaker,Megha Gupta,Small Business,Online,34,5708,22,151376.16,106521.57,44854.59,UPI
+ORD100690,12/10/2023,Central,Uttar Pradesh,Apparel,Jeans,Pankaj Gupta,Retail,Distributor,42,965,26,29992.2,19572.43,10419.77,Cash
+ORD100691,27/11/2023,Central,Madhya Pradesh,Furniture,Office Chair,Pankaj Gupta,Retail,Distributor,44,9023,17,329519.96,240938.7,88581.26,Credit Card
+ORD100692,11/12/2024,Central,Madhya Pradesh,Apparel,Women's Kurti,Nisha Yadav,Small Business,Online,29,2605,7,70256.85,48770.19,21486.66,UPI
+ORD100693,19/10/2025,West,Rajasthan,Groceries,Tea Pack,Deepak Sharma,Corporate,Online,23,509,2,11472.86,7344.66,4128.2,UPI
+ORD100694,14/11/2023,South,Telangana,Apparel,Women's Kurti,Nitin Saxena,Small Business,Online,29,2318,27,49072.06,34915.76,14156.3,Credit Card
+ORD100695,26/05/2025,East,West Bengal,Apparel,Men's T-Shirt,Rahul Verma,Retail,Online,36,1135,0,40860.0,27645.44,13214.56,UPI
+ORD100696,06/11/2024,Central,Madhya Pradesh,Home & Kitchen,Mixer Grinder,Kavita Tiwari,Small Business,In-Store,9,4835,0,43515.0,27277.84,16237.16,Credit Card
+ORD100697,09/02/2025,West,Rajasthan,Electronics,Smart LED TV 43-inch,Anjali Jain,Corporate,Distributor,23,39284,5,858355.4,642912.4,215443.0,Credit Card
+ORD100698,17/11/2024,South,Karnataka,Furniture,Office Chair,Pankaj Gupta,Retail,In-Store,24,9226,24,168282.24,113340.65,54941.59,Net Banking
+ORD100699,01/11/2025,North,Punjab,Apparel,Women's Kurti,Sneha Jain,Corporate,Distributor,27,1954,20,42206.4,31229.42,10976.98,Cash
+ORD100700,03/12/2025,West,Maharashtra,Furniture,Wardrobe,Vikas Patel,Corporate,Distributor,21,41558,1,863990.82,632732.12,231258.7,UPI
+ORD100701,13/01/2024,Central,Madhya Pradesh,Groceries,Tea Pack,Vivek Kumar,Corporate,Online,30,388,0,11640.0,8259.68,3380.32,Net Banking
+ORD100702,28/11/2025,West,Maharashtra,Home & Kitchen,Cookware Set,Manoj Verma,Small Business,Online,36,5984,28,155105.28,106188.26,48917.02,Credit Card
+ORD100703,02/06/2023,North,Delhi,Furniture,Office Chair,Ritu Patel,Corporate,Distributor,23,4388,29,71656.04,48485.59,23170.45,Cash
+ORD100704,01/12/2022,South,Telangana,Furniture,Wardrobe,Pankaj Gupta,Small Business,Online,43,51523,22,1728081.42,1282026.02,446055.4,Credit Card
+ORD100705,14/11/2023,South,Karnataka,Groceries,Basmati Rice 10kg,Nisha Yadav,Retail,Online,6,891,17,4437.18,3271.71,1165.47,Cash
+ORD100706,03/12/2023,North,Delhi,Furniture,Office Chair,Amit Sharma,Corporate,Online,48,9849,18,387656.64,248923.93,138732.71,Net Banking
+ORD100707,27/12/2025,Central,Uttar Pradesh,Furniture,Wardrobe,Swati Chauhan,Corporate,Distributor,24,29994,18,590281.92,376510.94,213770.98,Net Banking
+ORD100708,12-2024,North,Haryana,Apparel,Women's Kurti,Sandeep Yadav,Retail,Online,39,2822,1,108957.42,79688.83,29268.59,UPI
+ORD100709,28/12/2022,East,West Bengal,Home & Kitchen,Mixer Grinder,Anjali Jain,Retail,In-Store,33,3008,20,79411.2,54010.61,25400.59,Cash
+ORD100710,27/02/2022,East,West Bengal,Electronics,Bluetooth Speaker,Anjali Jain,Retail,Online,40,1688,25,50640.0,37785.64,12854.36,Net Banking
+ORD100711,11/10/2023,Central,Chhattisgarh,Home & Kitchen,Air Fryer,Pankaj Gupta,Retail,Distributor,41,13591,19,451357.11,278643.78,172713.33,Credit Card
+ORD100712,16/03/2025,Central,Madhya Pradesh,Electronics,Smart LED TV 43-inch,Priya Singh,Retail,Online,39,48187,0,1879293.0,1347983.2,531309.8,Net Banking
+ORD100713,23/02/2024,West,Gujarat,Groceries,Tea Pack,Rohit Kumar,Retail,Distributor,13,402,6,4912.44,3617.73,1294.71,Cash
+ORD100714,17/07/2024,South,Tamil Nadu,Home & Kitchen,Air Fryer,Rahul Verma,Retail,In-Store,39,5125,14,171892.5,112087.49,59805.01,Credit Card
+ORD100715,24/12/2022,West,Gujarat,Groceries,Tea Pack,Priya Singh,Small Business,In-Store,25,243,30,4252.5,3080.26,1172.24,Net Banking
+ORD100716,01/07/2025,East,Bihar,Apparel,Jeans,Ankit Kumar,Retail,Online,18,1431,16,21636.72,13524.76,8111.96,Cash
+ORD100717,18/01/2025,East,Odisha,Furniture,Wardrobe,Ritu Patel,Small Business,Distributor,22,57091,27,916881.46,584246.39,332635.07,Credit Card
+ORD100718,10/08/2025,North,Punjab,Apparel,Women's Kurti,Priya Singh,Small Business,Online,44,2986,6,123500.96,89787.76,33713.2,Cash
+ORD100719,28/01/2024,North,Delhi,Home & Kitchen,Air Fryer,Aarti Mishra,Retail,Distributor,35,4201,6,138212.9,99812.28,38400.62,Credit Card
+ORD100720,10/01/2024,South,Telangana,Furniture,Wardrobe,Sneha Jain,Corporate,In-Store,29,14707,15,362527.55,252839.45,109688.1,Cash
